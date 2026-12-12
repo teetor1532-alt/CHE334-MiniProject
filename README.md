@@ -9,7 +9,7 @@
 ![Aspen Plus](https://img.shields.io/badge/Aspen%20Plus-V14-orange)
 ![Aspen EDR](https://img.shields.io/badge/Aspen%20EDR-V14.2-orange)
 ![Method](https://img.shields.io/badge/Excel-Kern%20Method-217346)
-![Progress](https://img.shields.io/badge/Progress-~74%25-yellow)
+![Progress](https://img.shields.io/badge/Progress-~78%25-yellow)
 
 </div>
 
@@ -69,10 +69,10 @@ flowchart LR
 |---|:---:|---|
 | ❄️ Cooler | ✅ | `██████████` 100% — Aspen + Excel + EDR + ตารางเทียบ |
 | 🔥 Heater | ✅ | `██████████` 100% — Aspen + Excel + EDR + ตารางเทียบ + bellows |
-| ♻️ Heat recovery | ✅ | `██████████` 100% — Aspen + EDR + Excel + payback *(รออัปโหลดไฟล์)* |
-| 💧 Condenser C2 | 🟡 | `████░░░░░░` 40% — RadFrac เสร็จ, รอ HEATX / EDR / Excel |
-| ♨️ Reboiler C2 | 🟡 | `████░░░░░░` 40% — RadFrac เสร็จ, รอ HEATX / EDR / Excel |
-| 💰 Economics | 🟡 | `████░░░░░░` 40% |
+| ♻️ Heat recovery | 🟡 | `████████░░` 80% — Aspen + shortcut sizing + payback (1.5 เดือน), รอ EDR / Kern rating |
+| 💧 Condenser C2 | 🟡 | `███████░░░` 70% — EDR เสร็จ (AJM × 2 shells) ⚠️ vibration, รอ Excel |
+| ♨️ Reboiler C2 | 🟡 | `███████░░░` 70% — EDR เสร็จ (BKU kettle) ⚠️ overdesign 82%, รอ Excel |
+| 💰 Economics | 🟡 | `█████░░░░░` 50% — ราคา EDR ครบ 4 ตัว, รอตารางรวม |
 | 📝 Report | ⬜ | `█░░░░░░░░░` 10% |
 
 ---
@@ -81,15 +81,15 @@ flowchart LR
 
 | | ❄️ Cooler | 🔥 Heater | 💧 Condenser C2 | ♨️ Reboiler C2 |
 |---|---|---|---|---|
-| **TEMA** | AES | AEM + bellows | *กำลังทำ* | Kettle *(กำลังทำ)* |
+| **TEMA** | AES | AEM + bellows | AJM × 2 shells | BKU (kettle, U-tube) |
 | **Shell × L** | 17.25" × 5.1 m | 17.25" × 3.05 m | | |
-| **Tubes** | 212 × 3/4" BWG16, 2 pass | 194 × 3/4" BWG16, 4 pass | | |
+| **Tubes** | 212 × 3/4" BWG16, 2 pass | 194 × 3/4" BWG16, 4 pass | 1,320 × 3/4" BWG16, 2 pass | 284 U-tubes × 3/4" BWG16 |
 | **Baffles** | 175 mm × 26 | 240 mm × 11 (cut แนวตั้ง) | | |
 | **Hot / Cold** | BuAc / CW 30→40 °C | Steam 5 bar / T-MEOH | Vapor ~329 K / CW | Steam 3 bar / MeOH ~342 K |
 | **Duty** | 1,300 kW | 1,824 kW | 13,090 kW | 10,598 kW |
-| **Overdesign (EDR)** | 11% ✅ | 13% ✅ | | |
-| **ΔP shell / tube** | 0.024 / 0.216 bar ✅ | 0.052 / 0.146 bar ✅ | | |
-| **Cost (EDR)** | ~$31.6k | $24,743 | | |
+| **Overdesign (EDR)** | 11% ✅ | 13% ✅ | 15% ✅ | 82% ⚠️ |
+| **ΔP shell / tube** | 0.024 / 0.216 bar ✅ | 0.052 / 0.146 bar ✅ | 0.047 / 0.180 bar ✅ | 0.062 / 0.187 bar ✅ |
+| **Cost (EDR)** | ~$31.6k | $24,743 | $189,018 (2 shells) | $70,149 |
 
 ### 🔍 Excel (Kern) vs Aspen EDR
 
@@ -171,5 +171,6 @@ CHE334-MiniProject/
 ### 📥 ไฟล์ที่ยังไม่อยู่ใน repo
 - [ ] EDR ของ cooler
 - [ ] .bkp ล่าสุด (DSTWU ผ่านแล้ว)
-- [ ] ไฟล์ heat recovery (EDR / Excel)
+- [x] ไฟล์ heat recovery (sizing + economics)
+- [ ] EDR ของ HEATX heat recovery
 - [ ] ภาพ TEMA sheet และกราฟ temperature profile

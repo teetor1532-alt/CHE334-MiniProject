@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<HTEdata FileSignature="AspenTech/EDR V14.2 (40.1.0.297)" Date="12/12/2569" Time="15:12:35" FileDescription="Company:\nLocation:\nService of Unit:                                 Our Reference:\nItem No.:                                        Your Reference:\nDate:                       Rev No.:             Job No.:">
+<HTEdata FileSignature="AspenTech/EDR V14.2 (40.1.0.297)" Date="12/12/2569" Time="18:10:13" FileDescription="Company:\nLocation:\nService of Unit:                                 Our Reference:\nItem No.:                                        Your Reference:\nDate:                       Rev No.:             Job No.:">
   <application name="Tasc">
     <match>false</match>
     <result>101</result>
@@ -12,7 +12,7 @@
         <source>User</source>
       </scalar>
       <scalar name="BEXFilename">
-        <value>C:\Users\ASUS\AppData\Local\Temp\BJACTEMP\TA10C9C3DD3812566.BEX</value>
+        <value>C:\Users\ASUS\AppData\Local\Temp\BJACTEMP\TA336C0839423A0B0.BEX</value>
         <source>User</source>
       </scalar>
       <scalar name="CallingProgram">
@@ -79,6 +79,16 @@
       </scalar>
       <scalar name="FreeWaterMethodHSSTR">
         <value>STEAM-TA</value>
+        <source>User</source>
+      </scalar>
+      <scalar name="KetlID">
+        <uom>mm</uom>
+        <value>1600</value>
+        <source>User</source>
+      </scalar>
+      <scalar name="NozSepLVOutCS">
+        <uom></uom>
+        <value>1</value>
         <source>User</source>
       </scalar>
       <scalar name="NumCurvCS">
@@ -199,11 +209,6 @@
         <value>140</value>
         <source>User</source>
       </scalar>
-      <scalar name="TempOutHS">
-        <uom>C</uom>
-        <value>134</value>
-        <source>User</source>
-      </scalar>
       <scalar name="TempRangeOptCS">
         <uom></uom>
         <value>1</value>
@@ -216,12 +221,12 @@
       </scalar>
       <scalar name="TubeLng">
         <uom>mm</uom>
-        <value>4500</value>
+        <value>3200</value>
         <source>User</source>
       </scalar>
       <scalar name="TubeNum">
         <uom></uom>
-        <value>568</value>
+        <value>562</value>
         <source>User</source>
       </scalar>
       <scalar name="TubeNumInLayout">
@@ -605,7 +610,7 @@
       <array name="NozNumSS">
         <uom></uom>
         <values>
-          <valueslist list="1,1,2" />
+          <valueslist list="1,1,3" />
           <sourcelist list="Default,Default,User" />
         </values>
       </array>
@@ -675,7 +680,7 @@
         </stream>
         <stream streamnumber="2">
           <values>
-            <valueslist list="-7267.065,-6184.34,-6146.43,-6084.172,,,,,,,,,,,,,,,,,,,,,-7279.036,-6189.354,-6184.681,-6184.348,-6179.392,-6174.101,-6168.812,-6163.521,-6158.232,-6152.941,-6147.652,-6142.362,-6137.072,-6131.782,-6126.492,-6121.202,-6115.912,-6110.622,-6105.332,-6100.042,-6094.752,-6089.462,-6084.172" />
+            <valueslist list="-7267.065,-6184.34,-6147.126,-6084.907,,,,,,,,,,,,,,,,,,,,,-7279.036,-6189.354,-6184.681,-6184.348,-6179.43,-6174.179,-6168.928,-6163.677,-6158.425,-6153.174,-6147.923,-6142.671,-6137.42,-6132.169,-6126.918,-6121.666,-6116.415,-6111.164,-6105.912,-6100.661,-6095.41,-6090.158,-6084.907" />
             <sourcelist list="Calculated,Calculated,Calculated,Calculated,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           </values>
         </stream>
@@ -697,7 +702,7 @@
         </stream>
         <stream streamnumber="2">
           <values>
-            <valueslist list="69.3017,69.4368,94.6752,134,,,,,,,,,,,,,,,,,,,,,65.8866,66.0201,69.21,69.4368,72.7949,76.3596,79.9034,83.4271,86.9305,90.4142,93.8778,97.3221,100.7476,104.1537,107.5417,110.9108,114.2614,117.5948,120.9102,124.2084,127.4888,130.7532,134" />
+            <valueslist list="69.3017,69.4368,94.2212,133.55,,,,,,,,,,,,,,,,,,,,,65.8866,66.0201,69.21,69.4368,72.7689,76.3078,79.8259,83.3242,86.8029,90.2615,93.7009,97.1215,100.5227,103.9055,107.2696,110.6158,113.9438,117.2543,120.5475,123.8234,127.0822,130.3245,133.55" />
             <sourcelist list="Calculated,Calculated,Calculated,Calculated,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           </values>
         </stream>
@@ -712,7 +717,7 @@
         </stream>
         <stream streamnumber="2">
           <values>
-            <valueslist list=",1.379328,1.284685,1.160603,,,,,,,,,,,,,,,,,,,,,,1.221362,1.209982,1.209181,1.197443,1.18523,1.173334,1.161739,1.150435,1.139412,1.128659,1.118166,1.107922,1.09792,1.088149,1.078604,1.069275,1.060153,1.051234,1.042508,1.033972,1.025616,1.017437" />
+            <valueslist list=",1.379328,1.286273,1.161888,,,,,,,,,,,,,,,,,,,,,,1.221362,1.209982,1.209181,1.197533,1.185406,1.173591,1.162074,1.150844,1.139891,1.129204,1.118772,1.108589,1.098643,1.088928,1.079433,1.070152,1.061078,1.052202,1.043519,1.035023,1.026705,1.018563" />
             <sourcelist list="User,Calculated,Calculated,Calculated,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           </values>
         </stream>
@@ -757,7 +762,7 @@
         </stream>
         <stream streamnumber="2">
           <values>
-            <valueslist list=",1.471803,1.533565,1.633318,,,,,,,,,,,,,,,,,,,,,,1.463677,1.471262,1.471803,1.479853,1.488462,1.497081,1.505707,1.514334,1.522959,1.531575,1.540182,1.548775,1.55735,1.565906,1.574437,1.582942,1.591421,1.599868,1.608284,1.616664,1.625011,1.633318" />
+            <valueslist list=",1.471803,1.532432,1.632166,,,,,,,,,,,,,,,,,,,,,,1.463677,1.471262,1.471803,1.47979,1.488336,1.496892,1.505454,1.514019,1.52258,1.531134,1.53968,1.54821,1.556724,1.565218,1.573689,1.582135,1.590554,1.598943,1.607301,1.615625,1.623914,1.632166" />
             <sourcelist list="User,Calculated,Calculated,Calculated,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           </values>
         </stream>
@@ -772,7 +777,7 @@
         </stream>
         <stream streamnumber="2">
           <values>
-            <valueslist list=",0.01951423,0.02216054,0.02657394,,,,,,,,,,,,,,,,,,,,,,0.01916732,0.01949112,0.01951423,0.01985785,0.02022546,0.02059383,0.020963,0.02133288,0.02170347,0.02207469,0.02244658,0.02281912,0.0231922,0.02356592,0.02394016,0.02431489,0.02469022,0.02506602,0.02544232,0.02581904,0.02619632,0.02657394" />
+            <valueslist list=",0.01951423,0.02211165,0.02652146,,,,,,,,,,,,,,,,,,,,,,0.01916732,0.01949112,0.01951423,0.01985518,0.02022009,0.02058575,0.02095217,0.02131935,0.02168717,0.02205566,0.02242484,0.02279457,0.02316492,0.02353581,0.02390728,0.02427926,0.02465177,0.02502478,0.02539827,0.02577221,0.02614664,0.02652146" />
             <sourcelist list="User,Calculated,Calculated,Calculated,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           </values>
         </stream>
@@ -787,7 +792,7 @@
         </stream>
         <stream streamnumber="2">
           <values>
-            <valueslist list=",0.01116584,0.01204158,0.01338662,,,,,,,,,,,,,,,,,,,,,,0.01104654,0.01115793,0.01116584,0.01128292,0.01140702,0.01153019,0.01165249,0.01177388,0.01189441,0.01201406,0.01213286,0.01225083,0.01236796,0.01248428,0.01259978,0.01271447,0.0128284,0.01294155,0.01305394,0.01316556,0.01327647,0.01338662" />
+            <valueslist list=",0.01116584,0.01202591,0.01337136,,,,,,,,,,,,,,,,,,,,,,0.01104654,0.01115793,0.01116584,0.01128202,0.01140521,0.0115275,0.01164891,0.01176946,0.01188913,0.01200795,0.01212595,0.01224309,0.01235943,0.01247494,0.01258967,0.01270361,0.01281677,0.01292918,0.01304083,0.01315173,0.01326191,0.01337136" />
             <sourcelist list="User,Calculated,Calculated,Calculated,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,User,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           </values>
         </stream>
@@ -796,7 +801,7 @@
     <scalars type="results">
       <scalar name="Area">
         <uom>m2</uom>
-        <value>159.6364</value>
+        <value>114.2257</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="AreaAextAint">
@@ -811,32 +816,32 @@
       </scalar>
       <scalar name="AreaRatioClean">
         <uom>-</uom>
-        <value>4.756287</value>
+        <value>3.4441</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="AreaRatioDirty">
         <uom>-</uom>
-        <value>1.821004</value>
+        <value>1.31287</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="AreaReqClean">
         <uom>m2</uom>
-        <value>33.56324</value>
+        <value>33.16561</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="AreaReqDirty">
         <uom>m2</uom>
-        <value>87.66397</value>
+        <value>87.00455</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="AvgSSvelocity">
         <uom>m/s</uom>
-        <value>6.817179</value>
+        <value>9.743852</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="AvgTSvelocity">
         <uom>m/s</uom>
-        <value>27.75529</value>
+        <value>28.05161</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="BafLongMtl">
@@ -889,7 +894,7 @@
       </scalar>
       <scalar name="BareTubeArea">
         <uom>m2</uom>
-        <value>159.6364</value>
+        <value>114.2257</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ChannelCoverMtlStr">
@@ -932,27 +937,27 @@
       </scalar>
       <scalar name="CostAllExchangers">
         <uom>Dollar(US)</uom>
-        <value>70149</value>
+        <value>65819</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="CostLabor">
         <uom>Dollar(US)</uom>
-        <value>48172.45</value>
+        <value>46630.21</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="CostMaterial">
         <uom>Dollar(US)</uom>
-        <value>13984.32</value>
+        <value>13436.25</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="CostOneExchanger">
         <uom>Dollar(US)</uom>
-        <value>70149</value>
+        <value>65819</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="CostTubeMaterial">
         <uom>Dollar(US)</uom>
-        <value>7992</value>
+        <value>5752</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="DenBundleEnt">
@@ -962,7 +967,7 @@
       </scalar>
       <scalar name="DenBundleEx">
         <uom>kg/m3</uom>
-        <value>10.34434</value>
+        <value>6.27347</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="DenInLiqSS">
@@ -997,12 +1002,12 @@
       </scalar>
       <scalar name="DenOutLiqSS">
         <uom>kg/m3</uom>
-        <value>740.9561</value>
+        <value>741.0331</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="DenOutLiqTS">
         <uom>kg/m3</uom>
-        <value>934.7553</value>
+        <value>934.8361</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="DenOutNoz">
@@ -1022,7 +1027,7 @@
       </scalar>
       <scalar name="DenOutVapSS">
         <uom>kg/m3</uom>
-        <value>1.313829</value>
+        <value>1.311097</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="DenShlEnt">
@@ -1052,7 +1057,7 @@
       </scalar>
       <scalar name="DenTubesOut">
         <uom>kg/m3</uom>
-        <value>934.7553</value>
+        <value>934.8361</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="DenVapOutNoz">
@@ -1087,12 +1092,12 @@
       </scalar>
       <scalar name="DPratioSS">
         <uom>-</uom>
-        <value>0.415887</value>
+        <value>0.4331983</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="DPratioTS">
         <uom>-</uom>
-        <value>0.6222277</value>
+        <value>0.4932919</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="DutyRatio">
@@ -1102,27 +1107,27 @@
       </scalar>
       <scalar name="Effectiveness">
         <uom>-</uom>
-        <value>0.8905393</value>
+        <value>0.8906876</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="EffSurfPerShell">
         <uom>m2</uom>
-        <value>159.6364</value>
+        <value>114.2257</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="EffSurfPerShellTEMA">
         <uom>m2</uom>
-        <value>159.6364</value>
+        <value>114.2257</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="EffSurfPerUnit">
         <uom>m2</uom>
-        <value>159.6364</value>
+        <value>114.2257</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="EffSurfPerUnitTEMA">
         <uom>m2</uom>
-        <value>159.6364</value>
+        <value>114.2257</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="EnhancementSSDesc">
@@ -1135,22 +1140,22 @@
       </scalar>
       <scalar name="ExcessSurfClean">
         <uom>-</uom>
-        <value>375.6287</value>
+        <value>244.41</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ExcessSurfDirty">
         <uom>-</uom>
-        <value>82.10036</value>
+        <value>31.287</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ExchExitQualCS">
         <uom>-</uom>
-        <value>0.864455</value>
+        <value>0.864549</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ExchExitTempCS">
         <uom>C</uom>
-        <value>68.0518</value>
+        <value>67.9933</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ExchInletTempCS">
@@ -1179,42 +1184,42 @@
       </scalar>
       <scalar name="FilmCoefLocalTS">
         <uom>W/(m2*K)</uom>
-        <value>21079.11</value>
+        <value>21216.91</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FilmCoefSS">
         <uom>W/(m2*K)</uom>
-        <value>9506.673</value>
+        <value>9600.644</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FilmCoefTS">
         <uom>W/(m2*K)</uom>
-        <value>17427.61</value>
+        <value>17541.54</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FilmCoefTwoPhaseLocalTS">
         <uom>W/(m2*K)</uom>
-        <value>21079.11</value>
+        <value>21216.91</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FilmCoefTwoPhaseSS">
         <uom>W/(m2*K)</uom>
-        <value>9506.673</value>
+        <value>9600.644</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FilmCoefTwoPhaseTS">
         <uom>W/(m2*K)</uom>
-        <value>17427.61</value>
+        <value>17541.54</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FilmResSS">
         <uom>m2*K/W</uom>
-        <value>0.0001051893</value>
+        <value>0.0001041597</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FilmResTS">
         <uom>m2*K/W</uom>
-        <value>5.738022E-05</value>
+        <value>5.700753E-05</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FinnedArea">
@@ -1228,7 +1233,7 @@
       </scalar>
       <scalar name="FlRaCondEvapSS">
         <uom>kg/s</uom>
-        <value>9.75331</value>
+        <value>9.754369</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FlRaCondEvapTS">
@@ -1248,7 +1253,7 @@
       </scalar>
       <scalar name="FlRaCondVapOutSS">
         <uom>kg/s</uom>
-        <value>9.75331</value>
+        <value>9.754369</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FlRaCondVapOutTS">
@@ -1268,7 +1273,7 @@
       </scalar>
       <scalar name="FlRaLiqOutSS">
         <uom>kg/s</uom>
-        <value>1.529301</value>
+        <value>1.528241</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FlRaLiqOutTS">
@@ -1328,7 +1333,7 @@
       </scalar>
       <scalar name="FlRaVapOutSS">
         <uom>kg/s</uom>
-        <value>9.75331</value>
+        <value>9.754369</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FlRaVapOutTS">
@@ -1338,7 +1343,7 @@
       </scalar>
       <scalar name="FlRaVapOutWONonCondSS">
         <uom>kg/s</uom>
-        <value>9.75331</value>
+        <value>9.754369</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FlRaVapOutWONonCondTS">
@@ -1356,32 +1361,32 @@
       </scalar>
       <scalar name="FluxAct">
         <uom>kW/m2</uom>
-        <value>120.8403</value>
+        <value>121.7562</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FluxActCritRatio">
         <uom>-</uom>
-        <value>0.3231135</value>
+        <value>0.5140229</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FluxActHighest">
         <uom>kW/m2</uom>
-        <value>132.7159</value>
+        <value>133.8212</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FluxCrit">
         <uom>kW/m2</uom>
-        <value>410.7409</value>
+        <value>260.341</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FlwArBundleEnt">
         <uom>mm2</uom>
-        <value>532684.7</value>
+        <value>388843.7</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FlwArBundleEx">
         <uom>mm2</uom>
-        <value>568845.9</value>
+        <value>388843.7</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FlwArInNoz">
@@ -1396,7 +1401,7 @@
       </scalar>
       <scalar name="FlwArOutNoz">
         <uom>mm2</uom>
-        <value>88958.76</value>
+        <value>50873.59</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FlwArShlEnt">
@@ -1406,7 +1411,7 @@
       </scalar>
       <scalar name="FlwArShlEx">
         <uom>mm2</uom>
-        <value>244720.5</value>
+        <value>168664.7</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FlwArTubeInNoz">
@@ -1426,27 +1431,27 @@
       </scalar>
       <scalar name="FlwArTubes">
         <uom>mm2</uom>
-        <value>55331.06</value>
+        <value>54746.58</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FlwArTubesIn">
         <uom>mm2</uom>
-        <value>55331.06</value>
+        <value>54746.58</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FlwArTubesOut">
         <uom>mm2</uom>
-        <value>55331.06</value>
+        <value>54746.58</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FlwArTubeVapOutNoz">
         <uom>mm2</uom>
-        <value>88958.76</value>
+        <value>50873.59</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FlwArVapOutNoz">
         <uom>mm2</uom>
-        <value>88958.76</value>
+        <value>50873.59</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FoulCoefSS">
@@ -1461,12 +1466,12 @@
       </scalar>
       <scalar name="FoulMaxSS">
         <uom>m2*K/W</uom>
-        <value>0.0004660683</value>
+        <value>0.0003011205</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FoulMaxTS">
         <uom>m2*K/W</uom>
-        <value>0.0002818603</value>
+        <value>0.0001821062</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="FoulResSS">
@@ -1498,12 +1503,12 @@
       </scalar>
       <scalar name="GrossSurfAreaBundle">
         <uom>m2</uom>
-        <value>161.4172</value>
+        <value>115.9877</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="GrossSurfAreaUnit">
         <uom>m2</uom>
-        <value>161.4172</value>
+        <value>115.9877</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HdFrCovMtl">
@@ -1563,17 +1568,17 @@
       </scalar>
       <scalar name="HeatTranRatClean">
         <uom>W/(m2*K)</uom>
-        <value>5022.253</value>
+        <value>5057.874</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HeatTranRatDirty">
         <uom>W/(m2*K)</uom>
-        <value>1922.832</value>
+        <value>1928.031</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HeatTranRatService">
         <uom>W/(m2*K)</uom>
-        <value>1055.919</value>
+        <value>1468.562</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HeatTransFFEMeth">
@@ -1593,82 +1598,82 @@
       </scalar>
       <scalar name="HtLd2PhaseLiqPctSS">
         <uom>-</uom>
-        <value>0.2644776</value>
+        <value>0.2766496</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HtLd2PhaseLiqPctTS">
         <uom>-</uom>
-        <value>0.2138118</value>
+        <value>0.1679055</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HtLd2PhaseLiqSS">
         <uom>kW</uom>
-        <value>27.8678</value>
+        <value>29.15035</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HtLd2PhaseLiqTS">
         <uom>kW</uom>
-        <value>-22.77045</value>
+        <value>-17.88154</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HtLd2PhaseVapPctSS">
         <uom>-</uom>
-        <value>0.08550401</value>
+        <value>0.08952366</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HtLd2PhaseVapPctTS">
         <uom>-</uom>
-        <value>0.111231</value>
+        <value>0.08781525</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HtLd2PhaseVapSS">
         <uom>kW</uom>
-        <value>9.009491</value>
+        <value>9.433038</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HtLd2PhaseVapTS">
         <uom>kW</uom>
-        <value>-11.84584</value>
+        <value>-9.352114</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HtLdLatHtPctSS">
         <uom>-</uom>
-        <value>99.61423</value>
+        <value>99.59794</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HtLdLatHtPctTS">
         <uom>-</uom>
-        <value>99.33215</value>
+        <value>99.29295</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HtLdLatHtSS">
         <uom>kW</uom>
-        <value>10496.28</value>
+        <value>10494.56</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HtLdLatHtTS">
         <uom>kW</uom>
-        <value>-10578.64</value>
+        <value>-10574.46</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HtLdLiqPctSS">
         <uom>-</uom>
-        <value>0.03579052</value>
+        <value>0.03589144</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HtLdLiqPctTS">
         <uom>-</uom>
-        <value>0.3315473</value>
+        <value>0.4401585</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HtLdLiqSS">
         <uom>kW</uom>
-        <value>3.77122</value>
+        <value>3.781853</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HtLdLiqTS">
         <uom>kW</uom>
-        <value>-35.30899</value>
+        <value>-46.87584</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HtLdTotal">
@@ -1693,7 +1698,7 @@
       </scalar>
       <scalar name="HtLdVaporPctTS">
         <uom>-</uom>
-        <value>0.0112531</value>
+        <value>0.01116495</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HtLdVaporSS">
@@ -1703,7 +1708,7 @@
       </scalar>
       <scalar name="HtLdVaporTS">
         <uom>kW</uom>
-        <value>-1.198429</value>
+        <value>-1.18904</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="HtLoadInit">
@@ -1728,52 +1733,52 @@
       </scalar>
       <scalar name="InletTempBubPtSS">
         <uom>C</uom>
-        <value>69.3086</value>
+        <value>69.2974</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="InletTempBubPtTS">
         <uom>C</uom>
-        <value>131.4447</value>
+        <value>131.8367</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="InletTempDewPtTS">
         <uom>C</uom>
-        <value>132.896</value>
+        <value>132.9643</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="KetlBunExitQual">
         <uom>-</uom>
-        <value>0.1263302</value>
+        <value>0.2094815</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="KetlCylLeng">
         <uom>mm</uom>
-        <value>5602.512</value>
+        <value>4302.513</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="KetlEntrainFrac">
         <uom>-</uom>
-        <value>0.02031088</value>
+        <value>0.01271493</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="KetlID">
         <uom>mm</uom>
-        <value>1466.336</value>
+        <value>1600</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="KetlIDSpec">
         <uom>mm</uom>
-        <value>1466.336</value>
+        <value>1600</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="KetlOD">
         <uom>mm</uom>
-        <value>1491.736</value>
+        <value>1625.4</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="KetlRecircRatio">
         <uom>-</uom>
-        <value>6.006166</value>
+        <value>3.177955</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="LaborCostPerHr">
@@ -1788,17 +1793,17 @@
       </scalar>
       <scalar name="LatentHeatOutSS">
         <uom>kJ/kg</uom>
-        <value>1085.284</value>
+        <value>1085.404</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="LMTD">
         <uom>C</uom>
-        <value>63.74856</value>
+        <value>64.04496</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="LMTDEndPoints">
         <uom>C</uom>
-        <value>62.89025</value>
+        <value>62.87016</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="LocFluidHS">
@@ -1823,7 +1828,7 @@
       </scalar>
       <scalar name="MassQualVapOutSS">
         <uom>-</uom>
-        <value>0.864455</value>
+        <value>0.864549</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="MassQualVapOutTS">
@@ -1833,12 +1838,12 @@
       </scalar>
       <scalar name="MaxUnsuppLenBafBaf">
         <uom>mm</uom>
-        <value>635.3732</value>
+        <value>449.6589</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="MaxUnsuppLenBafEnd">
         <uom>mm</uom>
-        <value>635.3732</value>
+        <value>449.6589</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="MaxUnsuppLenUbend">
@@ -1938,7 +1943,7 @@
       </scalar>
       <scalar name="MinTempDiff">
         <uom>C</uom>
-        <value>60.23093</value>
+        <value>60.14634</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="MolWtLiqInSS">
@@ -1968,12 +1973,12 @@
       </scalar>
       <scalar name="MTDCorrected">
         <uom>C</uom>
-        <value>62.84497</value>
+        <value>63.15053</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="MTDCorrFactor">
         <uom>-</uom>
-        <value>0.99928</value>
+        <value>1.00446</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="NozDrainNomSS">
@@ -2048,7 +2053,7 @@
       </scalar>
       <scalar name="NozInterNumSS">
         <uom></uom>
-        <value>2</value>
+        <value>3</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="NozOnTemaSheet">
@@ -2058,7 +2063,7 @@
       </scalar>
       <scalar name="NozOutletIDSS">
         <uom>mm</uom>
-        <value>336.55</value>
+        <value>254.508</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="NozOutletIDTS">
@@ -2068,7 +2073,7 @@
       </scalar>
       <scalar name="NozOutletNomSS">
         <uom>mm</uom>
-        <value>355.6</value>
+        <value>254</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="NozOutletNomTS">
@@ -2088,7 +2093,7 @@
       </scalar>
       <scalar name="NozOutletODSS">
         <uom>mm</uom>
-        <value>355.6</value>
+        <value>273.05</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="NozOutletODTS">
@@ -2108,7 +2113,7 @@
       </scalar>
       <scalar name="NozTemaIntSS">
         <uom>mm</uom>
-        <value>355.6</value>
+        <value>254</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="NozTemaOutletSS">
@@ -2153,52 +2158,52 @@
       </scalar>
       <scalar name="OverallLength">
         <uom>mm</uom>
-        <value>6810.419</value>
+        <value>5542.572</value>
         <source>Default</source>
       </scalar>
       <scalar name="OverCoefClean">
         <uom>W/(m2*K)</uom>
-        <value>5022.253</value>
+        <value>5057.874</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="OverCoefCleanTEMA">
         <uom>W/(m2*K)</uom>
-        <value>5022.253</value>
+        <value>5057.874</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="OverCoefDirty">
         <uom>W/(m2*K)</uom>
-        <value>1922.832</value>
+        <value>1928.031</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="OverCoefDirtyTEMA">
         <uom>W/(m2*K)</uom>
-        <value>1922.832</value>
+        <value>1928.031</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="OverCoefMaxDirty">
         <uom>W/(m2*K)</uom>
-        <value>1055.919</value>
+        <value>1468.562</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="OverCoefMaxDirtyTEMA">
         <uom>W/(m2*K)</uom>
-        <value>1055.919</value>
+        <value>1468.562</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="OverResClean">
         <uom>m2*K/W</uom>
-        <value>0.0001991138</value>
+        <value>0.0001977115</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="OverResDirty">
         <uom>m2*K/W</uom>
-        <value>0.0005200662</value>
+        <value>0.0005186639</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="OverResMaxDirty">
         <uom>m2*K/W</uom>
-        <value>0.0009470424</value>
+        <value>0.0006809383</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PassPartWidthHor">
@@ -2213,12 +2218,12 @@
       </scalar>
       <scalar name="PranNumLiqOutSS">
         <uom>-</uom>
-        <value>6.288592</value>
+        <value>6.289758</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PranNumLiqOutTS">
         <uom>-</uom>
-        <value>1.380379</value>
+        <value>1.38133</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PranNumVapInTS">
@@ -2228,7 +2233,7 @@
       </scalar>
       <scalar name="PranNumVapOutSS">
         <uom>-</uom>
-        <value>0.8427982</value>
+        <value>0.8428214</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PrDrCalcAccCS">
@@ -2268,12 +2273,12 @@
       </scalar>
       <scalar name="PresDropCalcSS">
         <uom>bar</uom>
-        <value>0.06238305</value>
+        <value>0.06497975</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropCalcTS">
         <uom>bar</uom>
-        <value>0.1866683</value>
+        <value>0.1479876</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropCrossFlowatInletSS">
@@ -2288,32 +2293,32 @@
       </scalar>
       <scalar name="PresDropCrossFlowSS">
         <uom>bar</uom>
-        <value>0.02646367</value>
+        <value>0.02842167</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropEntBundleTS">
         <uom>bar</uom>
-        <value>0.01183177</value>
+        <value>0.01208139</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropExitBundleTS">
         <uom>bar</uom>
-        <value>0.0006392422</value>
+        <value>0.0006485977</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropFricSS">
         <uom>bar</uom>
-        <value>0.03816721</value>
+        <value>0.04280649</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropFricTS">
         <uom>bar</uom>
-        <value>0.26332</value>
+        <value>0.2041876</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropGravSS">
         <uom>bar</uom>
-        <value>0.01026819</value>
+        <value>0.007995432</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropGravTS">
@@ -2323,7 +2328,7 @@
       </scalar>
       <scalar name="PresDropInNozSS">
         <uom>bar</uom>
-        <value>0.003041972</value>
+        <value>0.003041971</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropInNozTS">
@@ -2338,17 +2343,17 @@
       </scalar>
       <scalar name="PresDropMomChangeSS">
         <uom>bar</uom>
-        <value>0.01394765</value>
+        <value>0.01417782</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropMomChangeTS">
         <uom>bar</uom>
-        <value>-0.07665166</value>
+        <value>-0.05620002</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropOutNozSS">
         <uom>bar</uom>
-        <value>0.008661576</value>
+        <value>0.01134286</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropOutNozTS">
@@ -2373,62 +2378,62 @@
       </scalar>
       <scalar name="PresDropPctCrossFlowSS">
         <uom>-</uom>
-        <value>69.33612</value>
+        <value>66.39568</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropPctEntBundleTS">
         <uom>-</uom>
-        <value>4.493306</value>
+        <value>5.916809</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropPctExitBundleTS">
         <uom>-</uom>
-        <value>0.2427625</value>
+        <value>0.317648</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropPctInNozSS">
         <uom>-</uom>
-        <value>7.970117</value>
+        <value>7.106331</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropPctInNozTS">
         <uom>-</uom>
-        <value>4.869065</value>
+        <value>6.279139</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropPctLiqOutNozSS">
         <uom>-</uom>
-        <value>0.4423524</value>
+        <value>0.3944111</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropPctOutNozSS">
         <uom>-</uom>
-        <value>22.69376</value>
+        <value>26.49798</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropPctOutNozTS">
         <uom>-</uom>
-        <value>4.992645</value>
+        <value>6.438507</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropPctThruTubesTS">
         <uom>-</uom>
-        <value>85.40222</value>
+        <value>81.0479</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropPctVapOutNozSS">
         <uom>-</uom>
-        <value>22.69376</value>
+        <value>26.49798</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropThruTubesTS">
         <uom>bar</uom>
-        <value>0.2248811</value>
+        <value>0.1654898</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDropVapOutNozSS">
         <uom>bar</uom>
-        <value>0.008661576</value>
+        <value>0.01134286</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresDsgnSS">
@@ -2458,17 +2463,17 @@
       </scalar>
       <scalar name="PresOperOutSS">
         <uom>bar</uom>
-        <value>1.153617</value>
+        <value>1.15102</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresOperOutTS">
         <uom>bar</uom>
-        <value>2.813332</value>
+        <value>2.852013</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="PresOutThermo">
         <uom>bar</uom>
-        <value>1.153617</value>
+        <value>1.15102</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ProgramMode">
@@ -2483,42 +2488,42 @@
       </scalar>
       <scalar name="ResCleanSSFilmPct">
         <uom>-</uom>
-        <value>52.82872</value>
+        <value>52.68265</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ResCleanTSFilmPct">
         <uom>-</uom>
-        <value>28.8178</value>
+        <value>28.83369</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ResCleanTWPct">
         <uom>-</uom>
-        <value>18.35349</value>
+        <value>18.48366</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ResDirtySSFilmPct">
         <uom>-</uom>
-        <value>20.22613</value>
+        <value>20.08231</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ResDirtySSFoulPct">
         <uom>-</uom>
-        <value>38.45664</value>
+        <value>38.56062</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ResDirtyTSFilmPct">
         <uom>-</uom>
-        <value>11.03325</value>
+        <value>10.99123</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ResDirtyTSFoulPct">
         <uom>-</uom>
-        <value>23.25711</value>
+        <value>23.31999</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ResDirtyTWPct">
         <uom>-</uom>
-        <value>7.02686</value>
+        <value>7.045858</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ResHtTrTW">
@@ -2528,52 +2533,52 @@
       </scalar>
       <scalar name="ResMaxDirtySSFilmPct">
         <uom>-</uom>
-        <value>11.10713</value>
+        <value>15.29649</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ResMaxDirtySSFoulPct">
         <uom>-</uom>
-        <value>49.21303</value>
+        <value>44.22141</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ResMaxDirtyTSFilmPct">
         <uom>-</uom>
-        <value>6.058886</value>
+        <value>8.371908</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ResMaxDirtyTSFoulPct">
         <uom>-</uom>
-        <value>29.76217</value>
+        <value>26.74343</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ResMaxDirtyTWPct">
         <uom>-</uom>
-        <value>3.858784</value>
+        <value>5.36676</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ReynNumLiqOutTS">
         <uom>-</uom>
-        <value>6184.126</value>
+        <value>6245.868</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ReynNumNomLiqInSS">
         <uom>-</uom>
-        <value>6595.645</value>
+        <value>5438.721</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ReynNumNomLiqOutSS">
         <uom>-</uom>
-        <value>882.0498</value>
+        <value>726.4235</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ReynNumNomVapOutSS">
         <uom>-</uom>
-        <value>169155.5</value>
+        <value>139525.2</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ReynNumVapInTS">
         <uom>-</uom>
-        <value>103719</value>
+        <value>104826.3</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ReyNumInlet">
@@ -2593,17 +2598,17 @@
       </scalar>
       <scalar name="RV2BundleEnt">
         <uom>kg/(m*s2)</uom>
-        <value>22.92566</value>
+        <value>15.44329</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="RV2BundleEx">
         <uom>kg/(m*s2)</uom>
-        <value>1866.758</value>
+        <value>2342.549</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="RV2CrossFlowMaxSS">
         <uom>kg/(m*s2)</uom>
-        <value>1866.758</value>
+        <value>2342.549</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="RV2InNoz">
@@ -2638,12 +2643,12 @@
       </scalar>
       <scalar name="RV2LiqOutNoz">
         <uom>kg/(m*s2)</uom>
-        <value>48.18396</value>
+        <value>48.18395</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="RV2OutNoz">
         <uom>kg/(m*s2)</uom>
-        <value>2185.891</value>
+        <value>2970.561</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="RV2ShlEnt">
@@ -2653,17 +2658,17 @@
       </scalar>
       <scalar name="RV2ShlEx">
         <uom>kg/(m*s2)</uom>
-        <value>288.8452</value>
+        <value>270.2555</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="RV2ThruTubesMaxTS">
         <uom>kg/(m*s2)</uom>
-        <value>4905.286</value>
+        <value>5010.585</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="RV2TubeInNoz">
         <uom>kg/(m*s2)</uom>
-        <value>2820.742</value>
+        <value>2820.743</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="RV2TubeOutNoz">
@@ -2673,17 +2678,17 @@
       </scalar>
       <scalar name="RV2TubesIn">
         <uom>kg/(m*s2)</uom>
-        <value>4905.286</value>
+        <value>5010.585</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="RV2TubesOut">
         <uom>kg/(m*s2)</uom>
-        <value>8.382282</value>
+        <value>8.56148</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="RV2VapOutNoz">
         <uom>kg/(m*s2)</uom>
-        <value>2185.891</value>
+        <value>2970.561</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="RV2Violation">
@@ -2772,7 +2777,7 @@
       </scalar>
       <scalar name="ShlMeanMetalTemp">
         <uom>C</uom>
-        <value>68.8888</value>
+        <value>68.8661</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ShlMtlStr">
@@ -2836,17 +2841,17 @@
       </scalar>
       <scalar name="SpecHeatOutLiqSS">
         <uom>kJ/(kg*K)</uom>
-        <value>3.510231</value>
+        <value>3.509242</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="SpecHeatOutLiqTS">
         <uom>kJ/(kg*K)</uom>
-        <value>4.218469</value>
+        <value>4.218371</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="SpecHeatOutVapSS">
         <uom>kJ/(kg*K)</uom>
-        <value>1.468453</value>
+        <value>1.468314</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="SSFFBaffHoleInlet">
@@ -3001,12 +3006,12 @@
       </scalar>
       <scalar name="SurfTensOutLiqSS">
         <uom>N/m</uom>
-        <value>0.0185916</value>
+        <value>0.01859692</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="SurfTensOutLiqTS">
         <uom>N/m</uom>
-        <value>0.05264144</value>
+        <value>0.05266108</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="TascProgMode">
@@ -3045,32 +3050,32 @@
       </scalar>
       <scalar name="TempOutSS">
         <uom>C</uom>
-        <value>68.0518</value>
+        <value>67.9933</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="TempOutTS">
         <uom>C</uom>
-        <value>129.5625</value>
+        <value>129.4681</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="TempTubeWallHighSS">
         <uom>C</uom>
-        <value>82.6113</value>
+        <value>82.6476</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="TempTubeWallHighTS">
         <uom>C</uom>
-        <value>128.7497</value>
+        <value>129.0262</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="TempTubeWallLowSS">
         <uom>C</uom>
-        <value>76.4782</value>
+        <value>76.2184</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="TempTubeWallLowTS">
         <uom>C</uom>
-        <value>89.5586</value>
+        <value>89.406</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ThermCondInLiqSS">
@@ -3085,17 +3090,17 @@
       </scalar>
       <scalar name="ThermCondOutLiqSS">
         <uom>W/(m*K)</uom>
-        <value>0.1866078</value>
+        <value>0.1866244</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ThermCondOutLiqTS">
         <uom>W/(m*K)</uom>
-        <value>0.6889495</value>
+        <value>0.688931</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ThermCondOutVapSS">
         <uom>W/(m*K)</uom>
-        <value>0.0193709</value>
+        <value>0.01936498</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="ThirdNozOnTemaSheet">
@@ -3227,27 +3232,27 @@
       </scalar>
       <scalar name="TubeLng">
         <uom>mm</uom>
-        <value>4500</value>
+        <value>3200</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="TubeLngAct">
         <uom>mm</uom>
-        <value>4500</value>
+        <value>3200</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="TubeLngEff">
         <uom>mm</uom>
-        <value>4447.612</value>
+        <value>3147.613</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="TubeLngSpec">
         <uom>mm</uom>
-        <value>4500</value>
+        <value>3200</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="TubeMeanMetalTemp">
         <uom>C</uom>
-        <value>103.356</value>
+        <value>103.4692</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="TubeModElast">
@@ -3266,11 +3271,11 @@
       </scalar>
       <scalar name="TubeNum">
         <uom></uom>
-        <value>568</value>
+        <value>562</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="TubeNumberStr">
-        <value>  284</value>
+        <value>  281</value>
         <source>User</source>
       </scalar>
       <scalar name="TubeNumInLayout">
@@ -3375,7 +3380,7 @@
       </scalar>
       <scalar name="UBendEffArea">
         <uom>m2</uom>
-        <value>8.447551</value>
+        <value>8.358316</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="UBendMaxUnsupLength">
@@ -3390,37 +3395,37 @@
       </scalar>
       <scalar name="VelCrossFlowInSS">
         <uom>m/s</uom>
-        <value>0.2007519</value>
+        <value>0.1639979</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VelCrossFlowMaxSS">
         <uom>m/s</uom>
-        <value>13.43361</value>
+        <value>19.3237</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VelCrossFlowOutSS">
         <uom>m/s</uom>
-        <value>13.43361</value>
+        <value>19.3237</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VelEntBundleSS">
         <uom>m/s</uom>
-        <value>0.2007519</value>
+        <value>0.1639979</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VelEntBundleTS">
         <uom>m/s</uom>
-        <value>55.41588</value>
+        <value>56.00751</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VelExitBundleSS">
         <uom>m/s</uom>
-        <value>13.43361</value>
+        <value>19.3237</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VelExitBundleTS">
         <uom>m/s</uom>
-        <value>0.09469612</value>
+        <value>0.09569883</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VelInNozSS">
@@ -3430,7 +3435,7 @@
       </scalar>
       <scalar name="VelInNozTS">
         <uom>m/s</uom>
-        <value>42.02268</value>
+        <value>42.02269</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VelLiqOutNozSS">
@@ -3440,7 +3445,7 @@
       </scalar>
       <scalar name="VelOutNozSS">
         <uom>m/s</uom>
-        <value>39.96024</value>
+        <value>46.5836</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VelOutNozTS">
@@ -3450,37 +3455,37 @@
       </scalar>
       <scalar name="VelShlEnt">
         <uom>m/s</uom>
-        <value>0.7742418</value>
+        <value>0.7742417</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VelShlEx">
         <uom>m/s</uom>
-        <value>14.52601</value>
+        <value>14.0508</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VelSS">
         <uom>m/s</uom>
-        <value>13.43361</value>
+        <value>19.3237</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VelThruTubesInTS">
         <uom>m/s</uom>
-        <value>55.41588</value>
+        <value>56.00751</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VelThruTubesMaxTS">
         <uom>m/s</uom>
-        <value>55.41588</value>
+        <value>56.00751</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VelThruTubesOutTS">
         <uom>m/s</uom>
-        <value>0.09469612</value>
+        <value>0.09569883</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VelTS">
         <uom>m/s</uom>
-        <value>55.41588</value>
+        <value>56.00751</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VelTubeLiqOutNozSS">
@@ -3490,12 +3495,12 @@
       </scalar>
       <scalar name="VelVapOutNozSS">
         <uom>m/s</uom>
-        <value>39.96024</value>
+        <value>46.5836</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VibIndicationTasc">
         <uom></uom>
-        <value>1</value>
+        <value>2</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VisInLiqSS">
@@ -3510,27 +3515,27 @@
       </scalar>
       <scalar name="VisOutLiqSS">
         <uom>mPa*s</uom>
-        <value>0.3343085</value>
+        <value>0.3344946</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VisOutLiqTS">
         <uom>mPa*s</uom>
-        <value>0.22544</value>
+        <value>0.2255945</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="VisOutVapSS">
         <uom>mPa*s</uom>
-        <value>0.01111766</value>
+        <value>0.01111562</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="WeightBundle">
         <uom>kg</uom>
-        <value>2247.735</value>
+        <value>1698.981</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="WeightEmpty">
         <uom>kg</uom>
-        <value>5816.137</value>
+        <value>4913.781</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="WeightFrontHd">
@@ -3545,12 +3550,12 @@
       </scalar>
       <scalar name="WeightShell">
         <uom>kg</uom>
-        <value>3303.483</value>
+        <value>2949.88</value>
         <source>Calculated</source>
       </scalar>
       <scalar name="WeightWithWater">
         <uom>kg</uom>
-        <value>15278.38</value>
+        <value>13453.44</value>
         <source>Calculated</source>
       </scalar>
     </scalars>
@@ -3558,7 +3563,7 @@
       <array name="arAreaHeatTran">
         <uom>m2</uom>
         <values>
-          <valueslist list="159.6364,,159.6364" />
+          <valueslist list="114.2257,,114.2257" />
           <sourcelist list="Calculated,Default,Calculated" />
           <textlist list=",," />
         </values>
@@ -3566,9 +3571,17 @@
       <array name="arAreaRatio">
         <uom>-</uom>
         <values>
-          <valueslist list="1.821004,,1.821004" />
+          <valueslist list="1.31287,,1.31287" />
           <sourcelist list="Calculated,Default,Calculated" />
           <textlist list=",," />
+        </values>
+      </array>
+      <array name="arAspenMsgs">
+        <uom></uom>
+        <values>
+          <valueslist list="46" />
+          <sourcelist list="Calculated" />
+          <textlist list="" />
         </values>
       </array>
       <array name="arBafNo">
@@ -3598,7 +3611,7 @@
       <array name="arDensLiqSS">
         <uom>kg/m3</uom>
         <values>
-          <valueslist list="739.1968,739.2783,739.3599,739.5229,739.6045,739.686,739.856,740.0261,740.1961,740.3661,740.5361,740.7062" />
+          <valueslist list="739.1968,739.2859,739.3751,739.5534,739.6426,739.7318,739.8942,740.0567,740.2192,740.3817,740.5442,740.7067" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -3606,7 +3619,7 @@
       <array name="arDensLiqTS">
         <uom>kg/m3</uom>
         <values>
-          <valueslist list=",,932.0576,932.2383,932.4807,932.6025,932.8474,932.9293,932.9982,933.0674,933.1367,933.2061" />
+          <valueslist list=",,931.9511,932.0845,932.2632,932.3528,932.5328,932.5961,932.6464,932.6967,932.7471,932.7975" />
           <sourcelist list="Default,Default,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -3614,7 +3627,7 @@
       <array name="arDensVapSS">
         <uom>kg/m3</uom>
         <values>
-          <valueslist list=",1.373384,1.37049,1.364703,1.361808,1.358914,1.352882,1.346849,1.340814,1.334778,1.32874,1.322701" />
+          <valueslist list=",1.373155,1.369988,1.363654,1.360486,1.357318,1.351549,1.345778,1.340007,1.334234,1.32846,1.322685" />
           <sourcelist list="Default,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -3622,9 +3635,9 @@
       <array name="arDensVapTS">
         <uom>kg/m3</uom>
         <values>
-          <valueslist list="1.584598,1.574429,1.565722,1.557011,1.545391,1.539578,1.527947,1.524073,1.520814,1.517555" />
-          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
-          <textlist list=",,,,,,,,," />
+          <valueslist list="1.58447,1.577319,1.570871,1.56442,1.555816,1.551512,1.542902,1.539883,1.53749,1.535095,1.532701" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
+          <textlist list=",,,,,,,,,," />
         </values>
       </array>
       <array name="arDesignDisplayNumber">
@@ -3646,7 +3659,7 @@
       <array name="arDistAlongExchSS">
         <uom>mm</uom>
         <values>
-          <valueslist list="0,0,0,0,939.2238,939.2238,939.2238,939.2238,1878.448,1878.448,1878.448,1878.448,2817.672,2817.672,2817.672,2817.672,3756.895,3756.895,3756.895,3756.895,4696.119,4696.119,4696.119,4696.119,0,0,0,0,939.2238,939.2238,939.2238,939.2238,1878.448,1878.448,1878.448,1878.448,2817.672,2817.672,2817.672,2817.672,3756.895,3756.895,3756.895,3756.895,4696.119,4696.119,4696.119,4696.119" />
+          <valueslist list="0,0,0,0,679.2238,679.2238,679.2238,679.2238,1358.448,1358.448,1358.448,1358.448,2037.672,2037.672,2037.672,2037.672,2716.895,2716.895,2716.895,2716.895,3396.119,3396.119,3396.119,3396.119,0,0,0,0,679.2238,679.2238,679.2238,679.2238,1358.448,1358.448,1358.448,1358.448,2037.672,2037.672,2037.672,2037.672,2716.895,2716.895,2716.895,2716.895,3396.119,3396.119,3396.119,3396.119" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -3654,7 +3667,7 @@
       <array name="arDistAlongExchTS">
         <uom>mm</uom>
         <values>
-          <valueslist list="0,939.2238,1878.448,2817.672,3756.895,4696.119,4696.119,3756.895,2817.672,1878.448,939.2238,0,0,939.2238,1878.448,2817.672,3756.895,4696.119,0,939.2238,1878.448,2817.672,3756.895,4696.119,4696.119,3756.895,2817.672,1878.448,939.2238,0,4696.119,3756.895,2817.672,1878.448,939.2238,0,0,939.2238,1878.448,2817.672,3756.895,4696.119,4696.119,3756.895,2817.672,1878.448,939.2238,0" />
+          <valueslist list="0,679.2238,1358.448,2037.672,2716.895,3396.119,3396.119,2716.895,2037.672,1358.448,679.2238,0,0,679.2238,1358.448,2037.672,2716.895,3396.119,0,679.2238,1358.448,2037.672,2716.895,3396.119,3396.119,2716.895,2037.672,1358.448,679.2238,0,3396.119,2716.895,2037.672,1358.448,679.2238,0,0,679.2238,1358.448,2037.672,2716.895,3396.119,3396.119,2716.895,2037.672,1358.448,679.2238,0" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -3662,7 +3675,7 @@
       <array name="arDpRatioS">
         <uom>-</uom>
         <values>
-          <valueslist list="0.415887,,0.415887" />
+          <valueslist list="0.4331983,,0.4331983" />
           <sourcelist list="Calculated,Default,Calculated" />
           <textlist list=",," />
         </values>
@@ -3670,7 +3683,7 @@
       <array name="arDpRatioT">
         <uom>-</uom>
         <values>
-          <valueslist list="0.6222277,,0.6222277" />
+          <valueslist list="0.4932919,,0.4932919" />
           <sourcelist list="Calculated,Default,Calculated" />
           <textlist list=",," />
         </values>
@@ -3678,7 +3691,7 @@
       <array name="arEnthalpySS">
         <uom>kJ/kg</uom>
         <values>
-          <valueslist list="-7267.389,-7257.077,-7246.765,-7226.141,-7215.829,-7205.517,-7193.613,-7181.709,-7169.804,-7157.9,-7145.996,-7134.091" />
+          <valueslist list="-7267.389,-7250.1,-7232.811,-7198.232,-7180.942,-7163.653,-7143.687,-7123.721,-7103.755,-7083.789,-7063.823,-7043.857" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -3686,7 +3699,7 @@
       <array name="arEnthalpyTS">
         <uom>kJ/kg</uom>
         <values>
-          <valueslist list="-14.40334,-15.82602,-306.3962,-596.9663,-829.9916,-946.5041,-1179.529,-1381.386,-1583.242,-1887.732,-2192.221,-2188.81" />
+          <valueslist list="-14.40334,-15.67856,-306.3691,-597.0596,-830.1221,-946.6533,-1179.716,-1381.535,-1583.354,-1785.172,-1986.991,-2188.81" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -3694,7 +3707,7 @@
       <array name="arEqVapFracSS">
         <uom>-</uom>
         <values>
-          <valueslist list="0.0581602,0.0809027,0.1036312,0.1263456,0.1263456,0.1036312,0.0809027,0.0581602,0.0581602,0.0809027,0.1036312,0.1263456,0.1263456,0.1036312,0.0809027,0.0581602,0.0581602,0.0809027,0.1036312,0.1263456,0.1263456,0.1036312,0.0809027,0.0581602,0,0.01933436,0.03875076,0.0581602,0.0581602,0.03875076,0.01933436,0,0,0.01933436,0.03875076,0.0581602,0.0581602,0.03875076,0.01933436,0,0,0.01933436,0.03875076,0.0581602,0.0581602,0.03875076,0.01933436,0" />
+          <valueslist list="0.09689747,0.1344598,0.1719949,0.2095025,0.2095025,0.1719949,0.1344598,0.09689747,0.09689747,0.1344598,0.1719949,0.2095025,0.2095025,0.1719949,0.1344598,0.09689747,0.09689747,0.1344598,0.1719949,0.2095025,0.2095025,0.1719949,0.1344598,0.09689747,0,0.03225357,0.0645824,0.09689747,0.09689747,0.0645824,0.03225357,0,0,0.03225357,0.0645824,0.09689747,0.09689747,0.0645824,0.03225357,0,0,0.03225357,0.0645824,0.09689747,0.09689747,0.0645824,0.03225357,0" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -3702,7 +3715,7 @@
       <array name="arEqVapFracTS">
         <uom>-</uom>
         <values>
-          <valueslist list="0,0.08961722,0.1828247,0.276053,0.3693018,0.4625713,0.4625713,0.3693018,0.276053,0.1828247,0.08961722,0,0,0.08961722,0.1828247,0.276053,0.3693018,0.4625713,1,0.8926479,0.7849951,0.6774264,0.5699428,0.4625453,0.4625713,0.3693018,0.276053,0.1828247,0.08961722,0,0.4625453,0.5699428,0.6774264,0.7849951,0.8926479,1,1,0.8926479,0.7849951,0.6774264,0.5699428,0.4625453,0.4625453,0.5699428,0.6774264,0.7849951,0.8926479,1" />
+          <valueslist list="0,0.08859434,0.1818879,0.2751965,0.3685201,0.4618585,0.4618585,0.3685201,0.2751965,0.1818879,0.08859434,0,0,0.08859434,0.1818879,0.2751965,0.3685201,0.4618585,1,0.8925526,0.7847797,0.6770683,0.5694191,0.4618325,0.4618585,0.3685201,0.2751965,0.1818879,0.08859434,0,0.4618325,0.5694191,0.6770683,0.7847797,0.8925526,1,1,0.8925526,0.7847797,0.6770683,0.5694191,0.4618325,0.4618325,0.5694191,0.6770683,0.7847797,0.8925526,1" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -3710,15 +3723,15 @@
       <array name="arFlowPatternTS">
         <uom></uom>
         <values>
-          <valueslist list="10,2,3,3,3,3,3,3,3,3,2,10,10,2,3,3,3,3,10,3,3,3,3,3,3,3,3,3,2,10,3,3,3,3,3,10,10,3,3,3,3,3,3,3,3,3,3,10" />
+          <valueslist list="10,3,3,3,3,3,3,3,3,3,3,10,10,3,3,3,3,3,10,3,3,3,3,3,3,3,3,3,3,10,3,3,3,3,3,10,10,3,3,3,3,3,3,3,3,3,3,10" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
-          <textlist list=",Strat. Wavy,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Strat. Wavy,,,Strat. Wavy,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Strat. Wavy,,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,,,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.," />
+          <textlist list=",Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,,,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,,,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.,Annular disp. Liq.," />
         </values>
       </array>
       <array name="arHeatFluxSS">
         <uom>kW/m2</uom>
         <values>
-          <valueslist list="129.4718,130.042,130.7091,131.544,132.7159,129.8129,129.1714,128.3216,129.2355,130.1371,130.8043,131.5915,130.9256,130.1328,129.4833,128.573,126.2805,127.1252,127.7593,129.5603,127.732,126.9087,126.2475,125.4663,35.55642,36.00383,36.35177,36.58894,116.3246,115.8449,116.0443,115.6697,119.5517,119.3761,119.8223,119.4412,122.8758,122.4264,123.0508,122.6386,123.5793,124.1229,124.6666,125.1209,125.377,124.8807,124.3716,123.8532" />
+          <valueslist list="129.4738,130.4435,131.1316,132.0089,133.3422,132.475,129.6622,128.7504,129.7674,130.7498,131.5134,132.3803,131.9019,131.034,130.2274,129.2441,127.1967,129.133,129.8186,130.6845,129.0156,128.1524,127.4701,126.578,35.69103,36.22014,36.55139,36.88894,117.4933,116.9393,117.0506,116.6076,120.5045,120.4026,120.9186,120.6435,124.0451,123.5188,124.0914,123.5957,124.4794,125.1044,125.7179,126.2457,126.4745,125.8965,125.3085,124.6973" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -3726,7 +3739,7 @@
       <array name="arHeatFluxTS">
         <uom>kW/m2</uom>
         <values>
-          <valueslist list="-35.55642,-115.6697,-119.5517,-122.6386,-123.5793,-123.8532,-124.3716,-124.1229,-123.0508,-119.3761,-116.0443,-36.00383,-36.35177,-115.8449,-119.8223,-122.4264,-124.6666,-124.8807,-129.4718,-128.3216,-129.2355,-128.573,-126.2805,-125.4663,-125.377,-125.1209,-122.8758,-119.4412,-116.3246,-36.58894,-126.2475,-127.1252,-129.4833,-130.1371,-129.1714,-130.042,-130.7091,-129.8129,-130.8043,-130.1328,-127.7593,-126.9087,-127.732,-129.5603,-130.9256,-131.5915,-132.7159,-131.544" />
+          <valueslist list="-35.69103,-116.6076,-120.5045,-123.5957,-124.4794,-124.6973,-125.3085,-125.1044,-124.0914,-120.4026,-117.0506,-36.22014,-36.55139,-116.9393,-120.9186,-123.5188,-125.7179,-125.8965,-129.4738,-128.7504,-129.7674,-129.2441,-127.1967,-126.578,-126.4745,-126.2457,-124.0451,-120.6435,-117.4933,-36.88894,-127.4701,-129.133,-130.2274,-130.7498,-129.6622,-130.4435,-131.1316,-132.475,-131.5134,-131.034,-129.8186,-128.1524,-129.0156,-130.6845,-131.9019,-132.3803,-133.3422,-132.0089" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -3734,7 +3747,7 @@
       <array name="arHTCoefSS">
         <uom>W/(m2*K)</uom>
         <values>
-          <valueslist list="9888.457,9956.728,10019.21,10145.75,10159.25,10047.86,9991.581,9854.354,9905.993,10022.64,10074.37,10111.73,10081.87,10042.81,9990.421,9873.02,9750.937,9878.067,9931.533,10024.46,9946.575,9821.337,9757.352,9661.467,4067.956,4361.125,4632.938,4885.185,9174.985,9067.67,9038.683,8946.267,9105.039,9207.663,9297.777,9311.154,9510.922,9423.128,9350.374,9237.675,9309.339,9424.988,9614.965,9698.27,9641.772,9541.723,9438.04,9310.433" />
+          <valueslist list="9885.947,10075.94,10158.34,10314.75,10333.29,10179.13,10100.73,9928.974,9985.724,10136.67,10139.03,10293.76,10272.72,10117.52,10114.08,9962.497,9848.46,9985.106,10066.73,10222.61,10152.57,9996.046,9914.94,9770.853,4060.05,4419.293,4738.409,5074.575,9292.7,9160.978,9104.123,8990.252,9147.592,9272.777,9383.646,9434.595,9618.178,9507.13,9417.283,9279.653,9346.915,9489.288,9696.559,9799.738,9744.956,9620.541,9494.202,9340.513" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -3742,7 +3755,7 @@
       <array name="arHTCoefTS">
         <uom>W/(m2*K)</uom>
         <values>
-          <valueslist list="916.8984,14725.47,18837.34,23687.63,25107.81,25401.74,25364.42,25223.77,23510.22,17916.87,14689.21,918.6506,918.1418,14213.96,17892.63,21325.56,24706.15,25345.9,25042.96,25607.06,29476.83,29444.28,25368.18,25343.02,25327.1,24705.74,21298.55,17041.59,14199.53,915.1593,25423.57,25405.19,29766.66,29774.99,25588.57,24791.48,24797.33,25571.53,29851.23,29779.05,25389.74,25403.87,25378.98,28291.98,30378.5,30445.09,32008.33,24797.37" />
+          <valueslist list="924.7309,14685.64,18821.77,23724.13,25131.78,25445.22,25411.53,25217.9,23538.38,17903.85,14644.56,926.3657,923.2938,14174.92,17876.35,21345.85,24721.48,25390.51,24874.7,25645.77,29326.49,29179.11,25374.3,25379.88,25368.95,24728.62,21315.12,17022.85,14157.78,921.3541,25490.56,28459.63,29536.51,29686.68,25631.93,24879.29,24879.87,32218,30618.04,30604.3,28435.96,25482.44,25439.01,28371.7,30525.89,30540.13,32126.31,24878.36" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -3750,7 +3763,7 @@
       <array name="arLatentHeatSS">
         <uom>kJ/kg</uom>
         <values>
-          <valueslist list="1082.528,1082.656,1082.784,1083.039,1083.167,1083.294,1083.561,1083.827,1084.093,1084.36,1084.626,1084.892" />
+          <valueslist list="1082.528,1082.668,1082.807,1083.087,1083.226,1083.366,1083.621,1083.875,1084.13,1084.384,1084.638,1084.893" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -3758,7 +3771,7 @@
       <array name="arLatentHeatTS">
         <uom>kJ/kg</uom>
         <values>
-          <valueslist list="2156.715,2157.553,2158.182,2158.81,2159.648,2160.067,2160.905,2161.184,2161.419,2161.654,2161.888,2162.123" />
+          <valueslist list="2156.724,2157.345,2157.81,2158.276,2158.897,2159.207,2159.828,2160.045,2160.218,2160.391,2160.563,2160.736" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -3766,7 +3779,7 @@
       <array name="arNozDistToFixedHeadExtSS" SizePerSet="3">
         <uom>mm</uom>
         <values>
-          <valueslist list="2273.3,5257.8,2520.95" />
+          <valueslist list="1625.6,3956.05,2146.3" />
           <sourcelist list="Calculated,Calculated,Calculated" />
           <textlist list=",," />
         </values>
@@ -3774,7 +3787,7 @@
       <array name="arNozDistToFixedHeadIntSS" SizePerSet="3">
         <uom>mm</uom>
         <values>
-          <valueslist list="2224.087,5208.588,2471.737" />
+          <valueslist list="1576.388,3906.837,2097.087" />
           <sourcelist list="Calculated,Calculated,Calculated" />
           <textlist list=",," />
         </values>
@@ -3782,7 +3795,7 @@
       <array name="arNozDistToTS" SizePerSet="6">
         <uom>mm</uom>
         <values>
-          <valueslist list="2273.3,5257.8,2520.95" />
+          <valueslist list="1625.6,3956.05,2146.3" />
           <sourcelist list="Calculated,Calculated,Calculated" />
           <textlist list=",," />
         </values>
@@ -3798,7 +3811,7 @@
       <array name="arNozID" SizePerSet="6">
         <uom>mm</uom>
         <values>
-          <valueslist list="202.7174,102.2604,336.55,304.8,52.5018" />
+          <valueslist list="202.7174,102.2604,254.508,304.8,52.5018" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,," />
         </values>
@@ -3814,7 +3827,7 @@
       <array name="arNozNPS" SizePerSet="6">
         <uom>mm</uom>
         <values>
-          <valueslist list="203.2,101.6,355.6,304.8,50.8" />
+          <valueslist list="203.2,101.6,254,304.8,50.8" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,," />
         </values>
@@ -3822,7 +3835,7 @@
       <array name="arNozNum" SizePerSet="6">
         <uom></uom>
         <values>
-          <valueslist list="1,1,2,1,1" />
+          <valueslist list="1,1,3,1,1" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,," />
         </values>
@@ -3830,7 +3843,7 @@
       <array name="arNozNumSS" SizePerSet="3">
         <uom></uom>
         <values>
-          <valueslist list="1,1,2" />
+          <valueslist list="1,1,3" />
           <sourcelist list="Calculated,Calculated,Calculated" />
           <textlist list=",," />
         </values>
@@ -3846,7 +3859,7 @@
       <array name="arNozOD" SizePerSet="6">
         <uom>mm</uom>
         <values>
-          <valueslist list="219.075,114.3,355.6,323.85,60.325" />
+          <valueslist list="219.075,114.3,273.05,323.85,60.325" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,," />
         </values>
@@ -3854,7 +3867,7 @@
       <array name="arNozODSS" SizePerSet="3">
         <uom>mm</uom>
         <values>
-          <valueslist list="219.075,114.3,355.6" />
+          <valueslist list="219.075,114.3,273.05" />
           <sourcelist list="Calculated,Calculated,Calculated" />
           <textlist list=",," />
         </values>
@@ -3878,7 +3891,7 @@
       <array name="arNozSpacing" SizePerSet="3">
         <uom>mm</uom>
         <values>
-          <valueslist list=",,2089.15" />
+          <valueslist list=",,882.65" />
           <sourcelist list="Default,Default,Calculated" />
           <textlist list=",," />
         </values>
@@ -3894,7 +3907,7 @@
       <array name="arNozWallThick" SizePerSet="6">
         <uom>mm</uom>
         <values>
-          <valueslist list="8.1788,6.0198,9.525,9.525,3.9116" />
+          <valueslist list="8.1788,6.0198,9.271,9.525,3.9116" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,," />
         </values>
@@ -3926,7 +3939,7 @@
       <array name="arPresDropShell">
         <uom>bar</uom>
         <values>
-          <valueslist list="0.06238305,,0.06238305" />
+          <valueslist list="0.06497975,,0.06497975" />
           <sourcelist list="Calculated,Default,Calculated" />
           <textlist list=",," />
         </values>
@@ -3934,7 +3947,7 @@
       <array name="arPresDropTube">
         <uom>bar</uom>
         <values>
-          <valueslist list="0.1866683,,0.1866683" />
+          <valueslist list="0.1479876,,0.1479876" />
           <sourcelist list="Calculated,Default,Calculated" />
           <textlist list=",," />
         </values>
@@ -3942,7 +3955,7 @@
       <array name="arPressurePointSS">
         <uom>bar</uom>
         <values>
-          <valueslist list="1.196457,1.184987,1.173517,1.162048,1.162048,1.173517,1.184987,1.196457,1.196457,1.184987,1.173517,1.162048,1.162048,1.173517,1.184987,1.196457,1.196457,1.184987,1.173517,1.162048,1.162048,1.173517,1.184987,1.196457,1.212958,1.207458,1.201957,1.196457,1.196457,1.201957,1.207458,1.212958,1.212958,1.207458,1.201957,1.196457,1.196457,1.201957,1.207458,1.212958,1.212958,1.207458,1.201957,1.196457,1.196457,1.201957,1.207458,1.212958" />
+          <valueslist list="1.194915,1.183954,1.172993,1.162032,1.162032,1.172993,1.183954,1.194915,1.194915,1.183954,1.172993,1.162032,1.162032,1.172993,1.183954,1.194915,1.194915,1.183954,1.172993,1.162032,1.162032,1.172993,1.183954,1.194915,1.212958,1.206944,1.200929,1.194915,1.194915,1.200929,1.206944,1.212958,1.212958,1.206944,1.200929,1.194915,1.194915,1.200929,1.206944,1.212958,1.212958,1.206944,1.200929,1.194915,1.194915,1.200929,1.206944,1.212958" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -3950,7 +3963,7 @@
       <array name="arPressurePointTS">
         <uom>bar</uom>
         <values>
-          <valueslist list="2.822676,2.829328,2.83598,2.842632,2.849283,2.855935,2.855935,2.849283,2.842632,2.83598,2.829328,2.822676,2.822676,2.829328,2.83598,2.842632,2.849283,2.855935,2.975986,2.952228,2.928469,2.90471,2.880952,2.857193,2.855935,2.849283,2.842632,2.83598,2.829328,2.822676,2.857193,2.880952,2.90471,2.928469,2.952228,2.975986,2.975986,2.952228,2.928469,2.90471,2.880952,2.857193,2.857193,2.880952,2.90471,2.928469,2.952228,2.975986" />
+          <valueslist list="2.86201,2.866902,2.871793,2.876684,2.881575,2.886467,2.886467,2.881575,2.876684,2.871793,2.866902,2.86201,2.86201,2.866902,2.871793,2.876684,2.881575,2.886467,2.975746,2.958145,2.940545,2.922944,2.905343,2.887743,2.886467,2.881575,2.876684,2.871793,2.866902,2.86201,2.887743,2.905343,2.922944,2.940545,2.958145,2.975746,2.975746,2.958145,2.940545,2.922944,2.905343,2.887743,2.887743,2.905343,2.922944,2.940545,2.958145,2.975746" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -3958,7 +3971,7 @@
       <array name="arPressurePropSS">
         <uom>bar</uom>
         <values>
-          <valueslist list="1.212958,1.210208,1.207458,1.201957,1.199207,1.196457,1.190722,1.184987,1.179252,1.173517,1.167783,1.162048" />
+          <valueslist list="1.212958,1.209951,1.206944,1.200929,1.197922,1.194915,1.189434,1.183954,1.178473,1.172993,1.167512,1.162032" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -3966,7 +3979,7 @@
       <array name="arPressurePropTS">
         <uom>bar</uom>
         <values>
-          <valueslist list="2.975986,2.952228,2.934409,2.91659,2.892831,2.880952,2.857193,2.849283,2.842632,2.83598,2.829328,2.822676" />
+          <valueslist list="2.975746,2.958145,2.944945,2.931744,2.914144,2.905343,2.887743,2.881575,2.876684,2.871793,2.866902,2.86201" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -3974,7 +3987,7 @@
       <array name="arQualitySS">
         <uom>-</uom>
         <values>
-          <valueslist list="0,0.009674553,0.01943632,0.03895463,0.04871116,0.05846594,0.06989766,0.08132588,0.09275058,0.1041717,0.1155893,0.1270034" />
+          <valueslist list="0,0.0161695,0.03242451,0.0649242,0.08116886,0.09741005,0.1162931,0.1351694,0.1540388,0.1729013,0.1917569,0.2106055" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -3982,7 +3995,7 @@
       <array name="arQualityTS">
         <uom>-</uom>
         <values>
-          <valueslist list="1,1,0.8662764,0.7326298,0.6256747,0.572229,0.4654019,0.3726529,0.2798984,0.1399338,0,0" />
+          <valueslist list="1,1,0.866145,0.7323465,0.6252377,0.5717065,0.464691,0.3718733,0.2790445,0.1862305,0.09343146,0" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -3998,7 +4011,7 @@
       <array name="arShellDPSS">
         <uom>bar</uom>
         <values>
-          <valueslist list="0.06238305" />
+          <valueslist list="0.06497975" />
           <sourcelist list="Calculated" />
           <textlist list="" />
         </values>
@@ -4006,7 +4019,7 @@
       <array name="arShellDPTS">
         <uom>bar</uom>
         <values>
-          <valueslist list="0.1866683" />
+          <valueslist list="0.1479876" />
           <sourcelist list="Calculated" />
           <textlist list="" />
         </values>
@@ -4070,7 +4083,7 @@
       <array name="arShellMaxTubeT">
         <uom>C</uom>
         <values>
-          <valueslist list="110.3417" />
+          <valueslist list="110.4087" />
           <sourcelist list="Calculated" />
           <textlist list="" />
         </values>
@@ -4078,7 +4091,7 @@
       <array name="arShellMeanShellT">
         <uom>C</uom>
         <values>
-          <valueslist list="68.8863" />
+          <valueslist list="68.8637" />
           <sourcelist list="Calculated" />
           <textlist list="" />
         </values>
@@ -4086,7 +4099,7 @@
       <array name="arShellMeanTubeT">
         <uom>C</uom>
         <values>
-          <valueslist list="106.0576" />
+          <valueslist list="106.1667" />
           <sourcelist list="Calculated" />
           <textlist list="" />
         </values>
@@ -4094,7 +4107,7 @@
       <array name="arShellMinTubeT">
         <uom>C</uom>
         <values>
-          <valueslist list="84.4646" />
+          <valueslist list="84.2702" />
           <sourcelist list="Calculated" />
           <textlist list="" />
         </values>
@@ -4118,7 +4131,7 @@
       <array name="arShellOutletPSS">
         <uom>bar</uom>
         <values>
-          <valueslist list="1.153617" />
+          <valueslist list="1.15102" />
           <sourcelist list="Calculated" />
           <textlist list="" />
         </values>
@@ -4126,7 +4139,7 @@
       <array name="arShellOutletPTS">
         <uom>bar</uom>
         <values>
-          <valueslist list="2.813332" />
+          <valueslist list="2.852013" />
           <sourcelist list="Calculated" />
           <textlist list="" />
         </values>
@@ -4134,7 +4147,7 @@
       <array name="arShelloutletTSS">
         <uom>C</uom>
         <values>
-          <valueslist list="68.0518" />
+          <valueslist list="67.9933" />
           <sourcelist list="Calculated" />
           <textlist list="" />
         </values>
@@ -4142,7 +4155,7 @@
       <array name="arShellOutletTTS">
         <uom>C</uom>
         <values>
-          <valueslist list="129.5625" />
+          <valueslist list="129.4681" />
           <sourcelist list="Calculated" />
           <textlist list="" />
         </values>
@@ -4150,7 +4163,7 @@
       <array name="arShellOutletXSS">
         <uom>-</uom>
         <values>
-          <valueslist list="0.864455" />
+          <valueslist list="0.864549" />
           <sourcelist list="Calculated" />
           <textlist list="" />
         </values>
@@ -4182,7 +4195,7 @@
       <array name="arSpecHtLiqSS">
         <uom>kJ/(kg*K)</uom>
         <values>
-          <valueslist list="3.532841,3.531793,3.530745,3.528649,3.527602,3.526554,3.524369,3.522184,3.519999,3.517813,3.515628,3.513444" />
+          <valueslist list="3.532841,3.531695,3.530549,3.528258,3.527112,3.525966,3.523878,3.52179,3.519702,3.517614,3.515525,3.513437" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -4190,7 +4203,7 @@
       <array name="arSpecHtLiqTS">
         <uom>kJ/(kg*K)</uom>
         <values>
-          <valueslist list=",,4.221895,4.221655,4.221335,4.221176,4.220857,4.220751,4.220663,4.220574,4.220485,4.220396" />
+          <valueslist list=",,4.222037,4.221859,4.221622,4.221504,4.221267,4.221185,4.221119,4.221053,4.220988,4.220922" />
           <sourcelist list="Default,Default,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -4198,7 +4211,7 @@
       <array name="arSpecHtVapSS">
         <uom>kJ/(kg*K)</uom>
         <values>
-          <valueslist list=",1.471416,1.471275,1.470993,1.470851,1.47071,1.470411,1.470112,1.469811,1.46951,1.469208,1.468905" />
+          <valueslist list=",1.471377,1.471225,1.47092,1.470767,1.470614,1.470331,1.470048,1.469763,1.469478,1.469192,1.468905" />
           <sourcelist list="Default,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -4206,15 +4219,15 @@
       <array name="arSpecHtVapTS">
         <uom>kJ/(kg*K)</uom>
         <values>
-          <valueslist list="2.248917,2.248371,2.246839,2.245356,2.243454,2.242535,2.240764,2.240194,2.239723,2.239258" />
-          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
-          <textlist list=",,,,,,,,," />
+          <valueslist list="2.248884,2.24889,2.247739,2.246615,2.245156,2.244445,2.243058,2.242583,2.242211,2.241842,2.241477" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
+          <textlist list=",,,,,,,,,," />
         </values>
       </array>
       <array name="arSSHTCoefTS">
         <uom>W/(m2*K)</uom>
         <values>
-          <valueslist list="4067.956,8946.267,9105.039,9237.675,9309.339,9310.433,9438.04,9424.988,9350.374,9207.663,9038.683,4361.125,4632.938,9067.67,9297.777,9423.128,9614.965,9541.723,9888.457,9854.354,9905.993,9873.02,9750.937,9661.467,9641.772,9698.27,9510.922,9311.154,9174.985,4885.185,9757.352,9878.067,9990.421,10022.64,9991.581,9956.728,10019.21,10047.86,10074.37,10042.81,9931.533,9821.337,9946.575,10024.46,10081.87,10111.73,10159.25,10145.75" />
+          <valueslist list="4060.05,8990.252,9147.592,9279.653,9346.915,9340.513,9494.202,9489.288,9417.283,9272.777,9104.123,4419.293,4738.409,9160.978,9383.646,9507.13,9696.559,9620.541,9885.947,9928.974,9985.724,9962.497,9848.46,9770.853,9744.956,9799.738,9618.178,9434.595,9292.7,5074.575,9914.94,9985.106,10114.08,10136.67,10100.73,10075.94,10158.34,10179.13,10139.03,10117.52,10066.73,9996.046,10152.57,10222.61,10272.72,10293.76,10333.29,10314.75" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -4222,7 +4235,7 @@
       <array name="arSurfTensLiqSS">
         <uom>N/m</uom>
         <values>
-          <valueslist list="0.01847007,0.0184757,0.01848133,0.0184926,0.01849823,0.01850387,0.01851561,0.01852736,0.0185391,0.01855084,0.01856259,0.01857433" />
+          <valueslist list="0.01847007,0.01847623,0.01848239,0.0184947,0.01850086,0.01850702,0.01851825,0.01852947,0.0185407,0.01855192,0.01856314,0.01857437" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -4230,7 +4243,7 @@
       <array name="arSurfTensLiqTS">
         <uom>N/m</uom>
         <values>
-          <valueslist list=",,0.05198818,0.05203178,0.05209029,0.05211971,0.05217888,0.05219868,0.05221537,0.05223209,0.05224885,0.05226565" />
+          <valueslist list=",,0.05196251,0.05199468,0.05203778,0.05205942,0.05210287,0.05211816,0.0521303,0.05214246,0.05215465,0.05216685" />
           <sourcelist list="Default,Default,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -4238,7 +4251,7 @@
       <array name="arTempBulkSS">
         <uom>C</uom>
         <values>
-          <valueslist list="68.9884,68.7416,68.4924,68.2407,68.2407,68.4924,68.7416,68.9884,68.9884,68.7416,68.4924,68.2407,68.2407,68.4924,68.7416,68.9884,68.9884,68.7416,68.4924,68.2407,68.2407,68.4924,68.7416,68.9884,69.3086,69.2206,69.1048,68.9884,68.9884,69.1048,69.2206,69.3086,69.3086,69.2206,69.1048,68.9884,68.9884,69.1048,69.2206,69.3086,69.3086,69.2206,69.1048,68.9884,68.9884,69.1048,69.2206,69.3086" />
+          <valueslist list="68.949,68.715,68.4788,68.2403,68.2403,68.4788,68.715,68.949,68.949,68.715,68.4788,68.2403,68.2403,68.4788,68.715,68.949,68.949,68.715,68.4788,68.2403,68.2403,68.4788,68.715,68.949,69.2974,69.2001,69.0749,68.949,68.949,69.0749,69.2001,69.2974,69.2974,69.2001,69.0749,68.949,68.949,69.0749,69.2001,69.2974,69.2974,69.2001,69.0749,68.949,68.949,69.0749,69.2001,69.2974" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -4246,7 +4259,7 @@
       <array name="arTempBulkTS">
         <uom>C</uom>
         <values>
-          <valueslist list="129.5396,131.4447,131.5248,131.6048,131.6846,131.7642,131.7642,131.6846,131.6048,131.5248,131.4447,129.5396,129.5396,131.4447,131.5248,131.6048,131.6846,131.7642,133.5374,132.896,132.6202,132.3422,132.0618,131.7792,131.7642,131.6846,131.6048,131.5248,131.4447,129.5396,131.7792,132.0618,132.3422,132.6202,132.896,133.5374,133.5374,132.896,132.6202,132.3422,132.0618,131.7792,131.7792,132.0618,132.3422,132.6202,132.896,133.5374" />
+          <valueslist list="129.4438,131.895,131.9531,132.0112,132.0692,132.1271,132.1271,132.0692,132.0112,131.9531,131.895,129.4438,129.4438,131.895,131.9531,132.0112,132.0692,132.1271,133.5373,132.9643,132.7606,132.5557,132.3496,132.1422,132.1271,132.0692,132.0112,131.9531,131.895,129.4438,132.1422,132.3496,132.5557,132.7606,132.9643,133.5373,133.5373,132.9643,132.7606,132.5557,132.3496,132.1422,132.1422,132.3496,132.5557,132.7606,132.9643,133.5373" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -4254,7 +4267,7 @@
       <array name="arTempFoulSurfSS">
         <uom>C</uom>
         <values>
-          <valueslist list="82.0817,81.8023,81.5382,81.2061,81.3042,81.4118,81.6696,82.0102,82.0346,81.7259,81.4763,81.2544,81.2269,81.4502,81.7024,82.0111,81.9391,81.6111,81.3564,81.1651,81.0825,81.4141,81.6803,81.9747,78.0492,77.4763,76.9512,76.4782,81.6669,81.8804,82.0593,82.238,82.4389,82.1855,81.992,81.8162,81.9079,82.0969,82.3806,82.5846,82.5834,82.3902,82.0707,81.8898,81.992,82.1927,82.3983,82.6113" />
+          <valueslist list="82.0458,81.661,81.3875,81.0383,81.1444,81.4932,81.5519,81.9162,81.9443,81.6137,81.4498,81.1005,81.0803,81.43,81.5908,81.9221,81.8644,81.6476,81.3746,81.0241,80.948,81.2991,81.5714,81.9036,78.0883,77.396,76.7888,76.2184,81.5926,81.8398,82.057,82.2679,82.4708,82.1847,81.961,81.7364,81.8459,82.0671,82.3771,82.6164,82.6152,82.3839,82.0401,81.8316,81.9275,82.1611,82.3986,82.6476" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -4262,7 +4275,7 @@
       <array name="arTempFoulSurfTS">
         <uom>C</uom>
         <values>
-          <valueslist list="90.7606,123.5896,125.1783,126.4275,126.7626,126.8884,126.8607,126.7637,126.3708,124.862,123.5447,90.3475,89.9468,123.2946,124.8281,125.8639,126.6386,126.8371,128.3674,127.8848,128.2359,127.9755,127.0839,126.8285,126.8138,126.6201,125.8356,124.516,123.2525,89.5586,126.8134,127.0579,127.9922,128.2495,127.848,128.2919,128.2663,127.8195,128.2383,127.9722,127.0299,126.7835,126.7462,127.4824,128.0323,128.2979,128.7497,128.2326" />
+          <valueslist list="90.8477,123.9547,125.5507,126.8015,127.1161,127.2265,127.1959,127.1083,126.7393,125.2282,123.9022,90.3446,89.8557,123.6452,125.189,126.2247,126.9839,127.1687,128.3322,127.944,128.3357,128.1264,127.3368,127.1549,127.1417,126.964,126.1916,124.866,123.5961,89.406,127.1415,127.8122,128.1467,128.3563,127.9057,128.2942,128.2667,128.8525,128.4654,128.2742,127.7843,127.1132,127.0706,127.7434,128.2348,128.426,128.8138,128.2311" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -4270,7 +4283,7 @@
       <array name="arTempPropSS">
         <uom>C</uom>
         <values>
-          <valueslist list="69.3086,69.2783,69.2206,69.1048,69.0467,68.9885,68.8654,68.7417,68.6174,68.4925,68.3669,68.2407" />
+          <valueslist list="69.2974,69.2625,69.2001,69.0749,69.0121,68.9491,68.8324,68.7151,68.5973,68.4789,68.3599,68.2404" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -4278,7 +4291,7 @@
       <array name="arTempPropTS">
         <uom>C</uom>
         <values>
-          <valueslist list="133.5374,132.896,132.6894,132.4815,132.2023,132.0618,131.7792,131.6846,131.6048,131.5248,131.4447,131.3643" />
+          <valueslist list="133.5373,132.9643,132.8117,132.6583,132.4528,132.3496,132.1422,132.0692,132.0112,131.9531,131.895,131.8367" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -4286,7 +4299,7 @@
       <array name="arTempSSBulkTS">
         <uom>C</uom>
         <values>
-          <valueslist list="69.3086,69.3086,69.3086,69.3086,69.3086,69.3086,69.2206,69.2206,69.2206,69.2206,69.2206,69.2206,69.1048,69.1048,69.1048,69.1048,69.1048,69.1048,68.9884,68.9884,68.9884,68.9884,68.9884,68.9884,68.9884,68.9884,68.9884,68.9884,68.9884,68.9884,68.7416,68.7416,68.7416,68.7416,68.7416,68.7416,68.4924,68.4924,68.4924,68.4924,68.4924,68.4924,68.2407,68.2407,68.2407,68.2407,68.2407,68.2407" />
+          <valueslist list="69.2974,69.2974,69.2974,69.2974,69.2974,69.2974,69.2001,69.2001,69.2001,69.2001,69.2001,69.2001,69.0749,69.0749,69.0749,69.0749,69.0749,69.0749,68.949,68.949,68.949,68.949,68.949,68.949,68.949,68.949,68.949,68.949,68.949,68.949,68.715,68.715,68.715,68.715,68.715,68.715,68.4788,68.4788,68.4788,68.4788,68.4788,68.4788,68.2403,68.2403,68.2403,68.2403,68.2403,68.2403" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -4294,7 +4307,7 @@
       <array name="arTempSSFoulSurfTS">
         <uom>C</uom>
         <values>
-          <valueslist list="78.0492,82.238,82.4389,82.5846,82.5834,82.6113,82.3983,82.3902,82.3806,82.1855,82.0593,77.4763,76.9512,81.8804,81.992,82.0969,82.0707,82.1927,82.0817,82.0102,82.0346,82.0111,81.9391,81.9747,81.992,81.8898,81.9079,81.8162,81.6669,76.4782,81.6803,81.6111,81.7024,81.7259,81.6696,81.8023,81.5382,81.4118,81.4763,81.4502,81.3564,81.4141,81.0825,81.1651,81.2269,81.2544,81.3042,81.2061" />
+          <valueslist list="78.0883,82.2679,82.4708,82.6164,82.6152,82.6476,82.3986,82.3839,82.3771,82.1847,82.057,77.396,76.7888,81.8398,81.961,82.0671,82.0401,82.1611,82.0458,81.9162,81.9443,81.9221,81.8644,81.9036,81.9275,81.8316,81.8459,81.7364,81.5926,76.2184,81.5714,81.6476,81.5908,81.6137,81.5519,81.661,81.3875,81.4932,81.4498,81.43,81.3746,81.2991,80.948,81.0241,81.0803,81.1005,81.1444,81.0383" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -4302,7 +4315,7 @@
       <array name="arTempWallSS">
         <uom>C</uom>
         <values>
-          <valueslist list="110.3417,110.1869,110.0684,109.9185,110.2724,109.7464,109.8642,110.0193,110.2431,110.1313,110.0272,109.9772,109.8043,109.8545,109.965,110.075,109.5026,109.359,109.2427,109.4445,108.9628,109.1147,109.2367,109.3605,85.8102,85.3349,84.8858,84.4646,107.0573,107.1661,107.3885,107.4855,108.5337,108.242,108.1459,107.8869,108.7282,108.8192,109.2392,109.3531,109.5573,109.4827,109.2819,109.2002,109.3583,109.4506,109.5452,109.645" />
+          <valueslist list="110.3063,110.1332,110.0099,109.8522,110.2493,110.4087,109.8536,110.0188,110.2689,110.1527,110.1555,109.9954,109.8708,110.0311,110.0159,110.1325,109.6279,109.8337,109.7104,109.5489,109.1085,109.2712,109.3946,109.5321,85.8786,85.3019,84.7669,84.2702,107.2382,107.3644,107.6059,107.7201,108.7736,108.4652,108.3542,108.0695,108.9215,109.0278,109.4628,109.594,109.7855,109.6907,109.4808,109.3875,109.5333,109.6408,109.7499,109.8656" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -4310,7 +4323,7 @@
       <array name="arTempWallTS">
         <uom>C</uom>
         <values>
-          <valueslist list="85.8102,107.4855,108.5337,109.3531,109.5573,109.645,109.5452,109.4827,109.2392,108.242,107.3885,85.3349,84.8858,107.1661,108.1459,108.8192,109.2819,109.4506,110.3417,110.0193,110.2431,110.075,109.5026,109.3605,109.3583,109.2002,108.7282,107.8869,107.0573,84.4646,109.2367,109.359,109.965,110.1313,109.8642,110.1869,110.0684,109.7464,110.0272,109.8545,109.2427,109.1147,108.9628,109.4445,109.8043,109.9772,110.2724,109.9185" />
+          <valueslist list="85.8786,107.7201,108.7736,109.594,109.7855,109.8656,109.7499,109.6907,109.4628,108.4652,107.6059,85.3019,84.7669,107.3644,108.3542,109.0278,109.4808,109.6408,110.3063,110.0188,110.2689,110.1325,109.6279,109.5321,109.5333,109.3875,108.9215,108.0695,107.2382,84.2702,109.3946,109.8337,110.0159,110.1527,109.8536,110.1332,110.0099,110.4087,110.1555,110.0311,109.7104,109.2712,109.1085,109.5489,109.8708,109.9954,110.2493,109.8522" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -4318,7 +4331,7 @@
       <array name="arThermCondLiqSS">
         <uom>W/(m*K)</uom>
         <values>
-          <valueslist list="0.1862269,0.1862446,0.1862622,0.1862975,0.1863152,0.1863328,0.1863696,0.1864064,0.1864433,0.1864801,0.1865169,0.1865537" />
+          <valueslist list="0.1862269,0.1862462,0.1862655,0.1863041,0.1863234,0.1863427,0.1863779,0.1864131,0.1864482,0.1864834,0.1865186,0.1865538" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -4326,7 +4339,7 @@
       <array name="arThermCondLiqTS">
         <uom>W/(m*K)</uom>
         <values>
-          <valueslist list=",,0.6894334,0.68941,0.6893765,0.6893588,0.6893215,0.6893085,0.6892973,0.6892859,0.6892743,0.6892625" />
+          <valueslist list=",,0.6894466,0.68943,0.6894066,0.6893945,0.689369,0.6893598,0.6893523,0.6893447,0.689337,0.6893293" />
           <sourcelist list="Default,Default,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -4334,7 +4347,7 @@
       <array name="arThermCondVapSS">
         <uom>W/(m*K)</uom>
         <values>
-          <valueslist list=",0.01949763,0.0194916,0.01947952,0.01947347,0.01946741,0.01945462,0.01944181,0.01942896,0.01941608,0.01940317,0.01939023" />
+          <valueslist list=",0.01949598,0.01948947,0.01947642,0.01946988,0.01946333,0.01945122,0.01943908,0.01942692,0.01941472,0.01940249,0.01939023" />
           <sourcelist list="Default,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -4342,15 +4355,15 @@
       <array name="arThermCondVapTS">
         <uom>W/(m*K)</uom>
         <values>
-          <valueslist list="0.02745592,0.02740042,0.02738255,0.02736456,0.02734041,0.02732826,0.02730382,0.02729563,0.02728873,0.02728182" />
-          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
-          <textlist list=",,,,,,,,," />
+          <valueslist list="0.02745591,0.02740634,0.02739313,0.02737986,0.02736208,0.02735315,0.02733521,0.0273289,0.02732389,0.02731886,0.02731383" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
+          <textlist list=",,,,,,,,,," />
         </values>
       </array>
       <array name="arTotalPrice">
         <uom>Dollar(US)</uom>
         <values>
-          <valueslist list="70149,,70149" />
+          <valueslist list="65819,,65819" />
           <sourcelist list="Calculated,Default,Calculated" />
           <textlist list=",," />
         </values>
@@ -4358,7 +4371,7 @@
       <array name="arTubeLenAct">
         <uom>mm</uom>
         <values>
-          <valueslist list="4500,,4500" />
+          <valueslist list="3200,,3200" />
           <sourcelist list="Calculated,Default,Calculated" />
           <textlist list=",," />
         </values>
@@ -4366,7 +4379,7 @@
       <array name="arTubeLenReq">
         <uom>mm</uom>
         <values>
-          <valueslist list="2471.165,,2471.165" />
+          <valueslist list="2437.408,,2437.408" />
           <sourcelist list="Calculated,Default,Calculated" />
           <textlist list=",," />
         </values>
@@ -4374,7 +4387,7 @@
       <array name="arTubeNo">
         <uom></uom>
         <values>
-          <valueslist list="568,,568" />
+          <valueslist list="562,,562" />
           <sourcelist list="Calculated,Default,Calculated" />
           <textlist list=",," />
         </values>
@@ -4446,7 +4459,7 @@
       <array name="arUTubeLength">
         <uom>mm</uom>
         <values>
-          <valueslist list="9089.771,9169.567,9249.364,9329.16,9408.957,9488.753,9568.549,9648.346,9728.142,9807.939,9887.734,9967.531,10047.33" />
+          <valueslist list="6489.771,6569.567,6649.364,6729.16,6808.957,6888.753,6968.549,7048.346,7128.142,7207.938,7287.735,7367.531,7447.328" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,," />
         </values>
@@ -4462,7 +4475,7 @@
       <array name="arVapFracTS">
         <uom></uom>
         <values>
-          <valueslist list="0,0.08961722,0.1828247,0.276053,0.3693018,0.4625713,0.4625713,0.3693018,0.276053,0.1828247,0.08961722,0,0,0.08961722,0.1828247,0.276053,0.3693018,0.4625713,1,0.8926479,0.7849951,0.6774264,0.5699428,0.4625453,0.4625713,0.3693018,0.276053,0.1828247,0.08961722,0,0.4625453,0.5699428,0.6774264,0.7849951,0.8926479,1,1,0.8926479,0.7849951,0.6774264,0.5699428,0.4625453,0.4625453,0.5699428,0.6774264,0.7849951,0.8926479,1" />
+          <valueslist list="0,0.08859434,0.1818879,0.2751965,0.3685201,0.4618585,0.4618585,0.3685201,0.2751965,0.1818879,0.08859434,0,0,0.08859434,0.1818879,0.2751965,0.3685201,0.4618585,1,0.8925526,0.7847797,0.6770683,0.5694191,0.4618325,0.4618585,0.3685201,0.2751965,0.1818879,0.08859434,0,0.4618325,0.5694191,0.6770683,0.7847797,0.8925526,1,1,0.8925526,0.7847797,0.6770683,0.5694191,0.4618325,0.4618325,0.5694191,0.6770683,0.7847797,0.8925526,1" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -4478,15 +4491,15 @@
       <array name="arVibDominantSpan" SizePerSet="15">
         <uom></uom>
         <values>
-          <valueslist list="1,3" />
+          <valueslist list="4,4" />
           <sourcelist list="Calculated,Calculated" />
-          <textlist list="Inlet,Outlet" />
+          <textlist list="U-bend,U-bend" />
         </values>
       </array>
       <array name="arVibFlElInsEstDamp" SizePerSet="15">
         <uom>-</uom>
         <values>
-          <valueslist list="0.05082806,0.05082806" />
+          <valueslist list="0.04943311,0.04943311" />
           <sourcelist list="Calculated,Calculated" />
           <textlist list="," />
         </values>
@@ -4518,7 +4531,7 @@
       <array name="arVibFlElInsWWcEst" SizePerSet="15">
         <uom>-</uom>
         <values>
-          <valueslist list="0.3125995,0.3125995" />
+          <valueslist list="0.2267893,0.2267893" />
           <sourcelist list="Calculated,Calculated" />
           <textlist list="," />
         </values>
@@ -4526,7 +4539,7 @@
       <array name="arVibFlElInsWWcHeavy" SizePerSet="15">
         <uom>-</uom>
         <values>
-          <valueslist list="0.2228641,0.2228641" />
+          <valueslist list="0.1594525,0.1594525" />
           <sourcelist list="Calculated,Calculated" />
           <textlist list="," />
         </values>
@@ -4534,7 +4547,7 @@
       <array name="arVibFlElInsWWcLight" SizePerSet="15">
         <uom>-</uom>
         <values>
-          <valueslist list="0.704758,0.704758" />
+          <valueslist list="0.5042332,0.5042332" />
           <sourcelist list="Calculated,Calculated" />
           <textlist list="," />
         </values>
@@ -4542,7 +4555,7 @@
       <array name="arVibFlElInsWWcMed" SizePerSet="15">
         <uom>-</uom>
         <values>
-          <valueslist list="0.4068923,0.4068923" />
+          <valueslist list="0.2911192,0.2911192" />
           <sourcelist list="Calculated,Calculated" />
           <textlist list="," />
         </values>
@@ -4598,15 +4611,15 @@
       <array name="arVibrationIndicator">
         <uom></uom>
         <values>
-          <valueslist list="1,,1" />
+          <valueslist list="2,,2" />
           <sourcelist list="Calculated,Default,Calculated" />
-          <textlist list="No,,No" />
+          <textlist list="Possible,,Possible" />
         </values>
       </array>
       <array name="arVibResAcRes" SizePerSet="45">
         <uom>cycle/s</uom>
         <values>
-          <valueslist list="1369.099,93.43563" />
+          <valueslist list="1369.099,119.6516" />
           <sourcelist list="Calculated,Calculated" />
           <textlist list="," />
         </values>
@@ -4614,7 +4627,7 @@
       <array name="arVibResFlowVel" SizePerSet="45">
         <uom>m/s</uom>
         <values>
-          <valueslist list="0.3260051,8.991446" />
+          <valueslist list="0.2688215,12.22543" />
           <sourcelist list="Calculated,Calculated" />
           <textlist list="," />
         </values>
@@ -4622,7 +4635,7 @@
       <array name="arVibResFtFa" SizePerSet="45">
         <uom>-</uom>
         <values>
-          <valueslist list="0.003308965,1.337271" />
+          <valueslist list="0.002728549,1.419868" />
           <sourcelist list="Calculated,Calculated" />
           <textlist list="," />
         </values>
@@ -4630,15 +4643,23 @@
       <array name="arVibResFtFn" SizePerSet="45">
         <uom>-</uom>
         <values>
-          <valueslist list="0.0436384,1.203577" />
+          <valueslist list="0.0253747,1.153987" />
           <sourcelist list="Calculated,Calculated" />
+          <textlist list="," />
+        </values>
+      </array>
+      <array name="arVibResFtFnAst" SizePerSet="45">
+        <uom></uom>
+        <values>
+          <valueslist list=",1" />
+          <sourcelist list="Default,Calculated" />
           <textlist list="," />
         </values>
       </array>
       <array name="arVibResFvFa" SizePerSet="45">
         <uom>-</uom>
         <values>
-          <valueslist list="0.004687334,1.89432" />
+          <valueslist list="0.003865142,2.011322" />
           <sourcelist list="Calculated,Calculated" />
           <textlist list="," />
         </values>
@@ -4646,7 +4667,7 @@
       <array name="arVibResFvFn" SizePerSet="45">
         <uom>-</uom>
         <values>
-          <valueslist list="0.06181624,1.704935" />
+          <valueslist list="0.03594469,1.634688" />
           <sourcelist list="Calculated,Calculated" />
           <textlist list="," />
         </values>
@@ -4654,9 +4675,9 @@
       <array name="arVibResInd" SizePerSet="45">
         <uom></uom>
         <values>
-          <valueslist list="1,1" />
+          <valueslist list="1,2" />
           <sourcelist list="Calculated,Calculated" />
-          <textlist list="No,No" />
+          <textlist list="No,Possible" />
         </values>
       </array>
       <array name="arVibResLoc" SizePerSet="45">
@@ -4670,7 +4691,7 @@
       <array name="arVibResNatFreq" SizePerSet="45">
         <uom>cycle/s</uom>
         <values>
-          <valueslist list="103.8145,103.8145" />
+          <valueslist list="147.2196,147.2196" />
           <sourcelist list="Calculated,Calculated" />
           <textlist list="," />
         </values>
@@ -4678,7 +4699,7 @@
       <array name="arVibResRhoV2" SizePerSet="45">
         <uom>kg/(m*s2)</uom>
         <values>
-          <valueslist list="78.56135,836.2996" />
+          <valueslist list="53.41805,937.6395" />
           <sourcelist list="Calculated,Calculated" />
           <textlist list="," />
         </values>
@@ -4686,7 +4707,7 @@
       <array name="arVibResSpan" SizePerSet="45">
         <uom>mm</uom>
         <values>
-          <valueslist list="635.3732,635.3732" />
+          <valueslist list="449.6589,449.6589" />
           <sourcelist list="Calculated,Calculated" />
           <textlist list="," />
         </values>
@@ -4718,7 +4739,7 @@
       <array name="arVibTubeEffectMass" SizePerSet="15">
         <uom>kg/m</uom>
         <values>
-          <valueslist list="0.949204,0.949204" />
+          <valueslist list="0.9483954,0.9483954" />
           <sourcelist list="Calculated,Calculated" />
           <textlist list="," />
         </values>
@@ -4726,7 +4747,7 @@
       <array name="arVibTubeNatFreq" SizePerSet="15">
         <uom>cycle/s</uom>
         <values>
-          <valueslist list="103.8145,103.8145" />
+          <valueslist list="147.2196,147.2196" />
           <sourcelist list="Calculated,Calculated" />
           <textlist list="," />
         </values>
@@ -4734,7 +4755,7 @@
       <array name="arViscBulkLiqSS">
         <uom>mPa*s</uom>
         <values>
-          <valueslist list="0.3300554,0.3302525,0.3304497,0.3308439,0.331041,0.3312381,0.3316491,0.3320602,0.3324712,0.3328822,0.3332932,0.3337043" />
+          <valueslist list="0.3300554,0.330271,0.3304865,0.3309176,0.3311331,0.3313486,0.3317414,0.3321342,0.332527,0.3329198,0.3333126,0.3337054" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -4742,7 +4763,7 @@
       <array name="arViscBulkLiqTS">
         <uom>mPa*s</uom>
         <values>
-          <valueslist list=",,0.2204459,0.22077,0.221207,0.2214276,0.2218731,0.2220227,0.2221491,0.2222758,0.2224031,0.2225308" />
+          <valueslist list=",,0.2202557,0.2204941,0.2208147,0.2209761,0.2213013,0.221416,0.2215072,0.2215987,0.2216904,0.2217823" />
           <sourcelist list="Default,Default,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -4750,7 +4771,7 @@
       <array name="arViscBulkVapSS">
         <uom>mPa*s</uom>
         <values>
-          <valueslist list=",0.01116034,0.01115834,0.01115431,0.0111523,0.01115027,0.01114599,0.01114169,0.01113736,0.01113302,0.01112864,0.01112425" />
+          <valueslist list=",0.01115979,0.01115762,0.01115328,0.01115109,0.0111489,0.01114484,0.01114076,0.01113666,0.01113254,0.0111284,0.01112423" />
           <sourcelist list="Default,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,," />
         </values>
@@ -4758,15 +4779,15 @@
       <array name="arViscBulkVapTS">
         <uom>mPa*s</uom>
         <values>
-          <valueslist list="0.01344114,0.0134177,0.01341015,0.01340256,0.01339237,0.01338725,0.01337694,0.01337349,0.01337059,0.01336767" />
-          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
-          <textlist list=",,,,,,,,," />
+          <valueslist list="0.01344113,0.0134202,0.01341462,0.01340902,0.01340152,0.01339775,0.01339018,0.01338752,0.01338541,0.01338329,0.01338117" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
+          <textlist list=",,,,,,,,,," />
         </values>
       </array>
       <array name="arVoidFracTS">
         <uom>-</uom>
         <values>
-          <valueslist list="0,0.7693387,0.8490969,0.8876686,0.9121622,0.9299349,0.9299349,0.9121622,0.8876686,0.8490969,0.7693387,0,0,0.7693387,0.8490969,0.8876686,0.9121622,0.9299349,1,0.9825431,0.9708501,0.9590427,0.9458496,0.9299289,0.9299349,0.9121622,0.8876686,0.8490969,0.7693387,0,0.9299289,0.9458496,0.9590427,0.9708501,0.9825431,1,1,0.9825431,0.9708501,0.9590427,0.9458496,0.9299289,0.9299289,0.9458496,0.9590427,0.9708501,0.9825431,1" />
+          <valueslist list="0,0.7686394,0.8491806,0.8878973,0.9124174,0.93018,0.93018,0.9124174,0.8878973,0.8491806,0.7686394,0,0,0.7686394,0.8491806,0.8878973,0.9124174,0.93018,1,0.9826541,0.9710155,0.9592488,0.9460844,0.9301739,0.93018,0.9124174,0.8878973,0.8491806,0.7686394,0,0.9301739,0.9460844,0.9592488,0.9710155,0.9826541,1,1,0.9826541,0.9710155,0.9592488,0.9460844,0.9301739,0.9301739,0.9460844,0.9592488,0.9710155,0.9826541,1" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
         </values>
@@ -4790,7 +4811,7 @@
       <array name="FlowMassLiqOutCS">
         <uom>kg/s</uom>
         <values>
-          <valueslist list="1.529301,4.655996E-22,1.477628,0.05167311" />
+          <valueslist list="1.528241,4.65275E-22,1.476595,0.05164619" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,," />
         </values>
@@ -4838,7 +4859,7 @@
       <array name="FlowMassVapOutCS">
         <uom>kg/s</uom>
         <values>
-          <valueslist list="9.75331,3.021337E-21,9.653476,0.09983385" />
+          <valueslist list="9.754369,3.021663E-21,9.654517,0.09985141" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,," />
         </values>
@@ -4886,7 +4907,7 @@
       <array name="FracMassLiqOutCS">
         <uom>-</uom>
         <values>
-          <valueslist list="0.135545,3.044525E-22,0.9662113,0.03378871" />
+          <valueslist list="0.135451,3.044512E-22,0.9662055,0.03379453" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,," />
         </values>
@@ -4934,7 +4955,7 @@
       <array name="FracMassVapOutCS">
         <uom>-</uom>
         <values>
-          <valueslist list="0.864455,3.097755E-22,0.9897641,0.01023589" />
+          <valueslist list="0.864549,3.097754E-22,0.9897634,0.01023658" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,," />
         </values>
@@ -4966,7 +4987,7 @@
       <array name="FracMoleLiqOutCS">
         <uom>-</uom>
         <values>
-          <valueslist list="0.135545,1E-20,0.9904458,0.009554214" />
+          <valueslist list="0.135451,1E-20,0.9904441,0.009555901" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,," />
         </values>
@@ -5014,7 +5035,7 @@
       <array name="FracMoleVapOutCS">
         <uom>-</uom>
         <values>
-          <valueslist list="0.864455,1E-20,0.9971554,0.002844603" />
+          <valueslist list="0.864549,1E-20,0.9971552,0.002844797" />
           <sourcelist list="Calculated,Calculated,Calculated,Calculated" />
           <textlist list=",,," />
         </values>
@@ -5030,57 +5051,57 @@
       <array name="NozCylODA-O">
         <uom>mm</uom>
         <values>
-          <valueslist list="219.075,114.3,355.6,355.6,323.85,60.325" />
-          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
-          <textlist list=",,,,," />
+          <valueslist list="219.075,114.3,273.05,273.05,273.05,323.85,60.325" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
+          <textlist list=",,,,,," />
         </values>
       </array>
       <array name="NozCylThickA-O">
         <uom>mm</uom>
         <values>
-          <valueslist list="8.1788,6.0198,9.525,9.525,9.525,3.9116" />
-          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
-          <textlist list=",,,,," />
+          <valueslist list="8.1788,6.0198,9.271,9.271,9.271,9.525,3.9116" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
+          <textlist list=",,,,,," />
         </values>
       </array>
       <array name="NozDistanceA-O">
         <uom>mm</uom>
         <values>
-          <valueslist list="2273.3,5257.8,2520.95,4610.1" />
-          <sourcelist list="Calculated,Calculated,Calculated,Calculated" />
-          <textlist list=",,," />
+          <valueslist list="1625.6,3956.05,2146.3,3028.95,3911.6" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated" />
+          <textlist list=",,,," />
         </values>
       </array>
       <array name="NozFunctionA-O">
         <uom></uom>
         <values>
-          <valueslist list="1,7,8,8,1,2" />
-          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
-          <textlist list=",,,,," />
+          <valueslist list="1,7,8,8,8,1,2" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
+          <textlist list=",,,,,," />
         </values>
       </array>
       <array name="NozLocA-O">
         <uom></uom>
         <values>
-          <valueslist list="5,7,4,6,2,2" />
-          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
-          <textlist list=",,,,," />
+          <valueslist list="5,7,4,5,6,2,2" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
+          <textlist list=",,,,,," />
         </values>
       </array>
       <array name="NozOriAngA-O">
         <uom></uom>
         <values>
-          <valueslist list="180,180,0,0,0,180" />
-          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
-          <textlist list=",,,,," />
+          <valueslist list="180,180,0,0,0,0,180" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
+          <textlist list=",,,,,," />
         </values>
       </array>
       <array name="NozShellSideA-O">
         <uom></uom>
         <values>
-          <valueslist list="1,1,1,1,2,2" />
-          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
-          <textlist list="Yes,Yes,Yes,Yes,No,No" />
+          <valueslist list="1,1,1,1,1,2,2" />
+          <sourcelist list="Calculated,Calculated,Calculated,Calculated,Calculated,Calculated,Calculated" />
+          <textlist list="Yes,Yes,Yes,Yes,Yes,No,No" />
         </values>
       </array>
       <array name="PresDropAllo">
@@ -5094,7 +5115,7 @@
       <array name="PresDropCalc">
         <uom>bar</uom>
         <values>
-          <valueslist list="0.1866683,0.06238305" />
+          <valueslist list="0.1479876,0.06497975" />
           <sourcelist list="Calculated,Calculated" />
           <textlist list="," />
         </values>
@@ -5110,7 +5131,7 @@
       <array name="PresOperOut">
         <uom>bar</uom>
         <values>
-          <valueslist list="2.813332,1.153617" />
+          <valueslist list="2.852013,1.15102" />
           <sourcelist list="Calculated,Calculated" />
           <textlist list="," />
         </values>
@@ -5118,9 +5139,9 @@
       <array name="TascMsg">
         <uom></uom>
         <values>
-          <valueslist list="Message;1854;0;  270000.000; 23;  407.150000; 11; 0.000000000;  0;  402.997700; 11;     1;     0;     0;     0;     1;     0;     0;     0;,Message;1861;0;  407.150000; 11;  402.997700; 11; 0.000000000;  0; 0.000000000;  0;     1;     0;     0;     0;     1;     0;     0;     0;,Message;1860;0;-0.10650E+08; 14;    4.897778; 12;  402.997700; 11; 0.000000000;  0;     1;     0;     0;     0;     1;     0;     0;     0;,Message;1860;0; 0.10537E+08; 14;   11.282611; 12;  342.353946; 11; 0.862600000;  0;     2;     0;     0;     0;     2;     0;     0;     0;,Input Warning;1107;0; 0.000000000;  0; 0.000000000;  0; 0.000000000;  0; 0.000000000;  0;   562;   568;     0;     0;   562;   568;     0;     0;,Message;1925;0;  402.997700; 11;  402.712466; 11;  270000.000; 23;  281333.170; 23;     1;     0;     0;     0;     1;     0;     0;     0;,Message;1925;0;  342.353946; 11;  341.201811; 11;  120600.000; 23;  115361.695; 23;     2;     0;     0;     0;     2;     0;     0;     0;" />
-          <sourcelist list="Default,Default,Default,Default,Default,Default,Default" />
-          <textlist list=",,,,,," />
+          <valueslist list="Message;1860;0;-0.10650E+08; 14;    4.897778; 12;  402.997700; 11; 0.000000000;  0;     1;     0;     0;     0;     1;     0;     0;     0;,Message;1860;0; 0.10537E+08; 14;   11.282610; 12;  342.353946; 11; 0.862600000;  0;     2;     0;     0;     0;     2;     0;     0;     0;,Operation Warning;1611;0; 0.000000000;  0; 0.000000000;  0; 0.000000000;  0; 0.000000000;  0;     0;     0;     1;     0;     0;     0;     1;     0;,Message;1925;0;  402.997700; 11;  402.618071; 11;  270000.000; 23;  285201.242; 23;     1;     0;     0;     0;     1;     0;     0;     0;,Message;1925;0;  342.353946; 11;  341.143345; 11;  120600.000; 23;  115102.025; 23;     2;     0;     0;     0;     2;     0;     0;     0;" />
+          <sourcelist list="Default,Default,Default,Default,Default" />
+          <textlist list=",,,," />
         </values>
       </array>
       <array name="TempIn">
@@ -5134,7 +5155,7 @@
       <array name="TempOut">
         <uom>C</uom>
         <values>
-          <valueslist list="129.5625,68.0518" />
+          <valueslist list="129.4681,67.9933" />
           <sourcelist list="Calculated,Calculated" />
           <textlist list="," />
         </values>
@@ -5150,7 +5171,7 @@
       <array name="VapFracOut">
         <uom></uom>
         <values>
-          <valueslist list="0,0.864455" />
+          <valueslist list="0,0.864549" />
           <sourcelist list="Calculated,Calculated" />
           <textlist list="," />
         </values>
@@ -5181,13 +5202,13 @@
                 <useType source="engine" value="VapourOutlet" />
                 <location source="engine" value="0" />
               </NozzleUse>
-              <internalDiameter source="engine" value=".33655" />
-              <wallThickness source="engine" value=".009525" />
+              <internalDiameter source="engine" value=".254508" />
+              <wallThickness source="engine" value=".009271" />
             </Nozzle>
             <internalDiameter source="engine" value=".7366" />
             <wallThickness source="engine" value=".00952500000000001" />
             <shellType source="engine" value="shltK" />
-            <kettleLargeShellDiameter source="engine" value="1.46633625" />
+            <kettleLargeShellDiameter source="engine" value="1.6" />
             <kettleLargeShellThickness source="engine" value="1E-20" />
           </Shell>
           <TubeBundle>
@@ -5221,7 +5242,10 @@
                   <y source="engine" value=".333375" />
                 </CentrePosition>
                 <TubeVibration>
-                  <CentrePosition />
+                  <CentrePosition>
+                    <x value=".0126999998092651" />
+                    <y value=".333375" />
+                  </CentrePosition>
                   <TubeLineIndex source="engine" value="1" />
                   <VibrationTubeIndex source="engine" value="3" />
                   <TubeLineNumber source="engine" value="2" />
@@ -5234,7 +5258,7 @@
                   <VibrationTubeIndex source="engine" value="4" />
                   <TubeLineNumber source="engine" value="2" />
                   <VibrationIndicator source="engine" value="1" />
-                  <ResonanceIndicator source="engine" value="1" />
+                  <ResonanceIndicator source="engine" value="2" />
                 </TubeVibration>
                 <tubeLineIdentifier source="engine" value="2" />
                 <tubeType source="engine" value="tlNormal" />
@@ -5557,7 +5581,10 @@
                   <y source="engine" value="-.333375" />
                 </CentrePosition>
                 <TubeVibration>
-                  <CentrePosition />
+                  <CentrePosition>
+                    <x value=".0126999998092651" />
+                    <y value="-.333375" />
+                  </CentrePosition>
                   <TubeLineIndex source="engine" value="1" />
                   <VibrationTubeIndex source="engine" value="3" />
                   <TubeLineNumber source="engine" value="28" />
@@ -5570,7 +5597,7 @@
                   <VibrationTubeIndex source="engine" value="4" />
                   <TubeLineNumber source="engine" value="28" />
                   <VibrationIndicator source="engine" value="1" />
-                  <ResonanceIndicator source="engine" value="1" />
+                  <ResonanceIndicator source="engine" value="2" />
                 </TubeVibration>
                 <tubeLineIdentifier source="engine" value="2" />
                 <tubeType source="engine" value="tlNormal" />
@@ -5684,13 +5711,13 @@
                 <useType source="engine" value="VapourOutlet" />
                 <location source="engine" value="0" />
               </NozzleUse>
-              <internalDiameter source="engine" value=".33655" />
-              <wallThickness source="engine" value=".009525" />
+              <internalDiameter source="engine" value=".254508" />
+              <wallThickness source="engine" value=".009271" />
             </Nozzle>
             <internalDiameter source="engine" value=".7366" />
             <wallThickness source="engine" value=".00952500000000001" />
             <shellType source="engine" value="shltK" />
-            <kettleLargeShellDiameter source="engine" value="1.46633625" />
+            <kettleLargeShellDiameter source="engine" value="1.6" />
             <kettleLargeShellThickness source="engine" value="1E-20" />
           </Shell>
           <TubeBundle>
@@ -5725,8 +5752,8 @@
                 </CentrePosition>
                 <TubeVibration>
                   <CentrePosition>
-                    <x value="0" />
-                    <y value="0" />
+                    <x value=".0126999998092651" />
+                    <y value=".333375" />
                   </CentrePosition>
                   <TubeLineIndex value="1" />
                   <TubeLineIndex source="engine" value="1" />
@@ -6061,8 +6088,8 @@
                 </CentrePosition>
                 <TubeVibration>
                   <CentrePosition>
-                    <x value="0" />
-                    <y value="0" />
+                    <x value=".0126999998092651" />
+                    <y value="-.333375" />
                   </CentrePosition>
                   <TubeLineIndex value="1" />
                   <TubeLineIndex source="engine" value="1" />
@@ -6246,7 +6273,7 @@
               <recesstype value="0" />
               <recessod value="0" />
               <recessdepth value="0" />
-              <hubod value="40.3745" />
+              <hubod value="0" />
               <ringod value="0" />
               <ringid value="0" />
               <ringtks value="0" />
@@ -6256,10 +6283,10 @@
               <weldheight value="0" />
               <engbolt>
                 <materialid value="0" />
-                <holeod value=".75" />
-                <od value=".625" />
-                <boltcircle value="42.125" />
-                <numbolt value="28" />
+                <holeod value="0" />
+                <od value="0" />
+                <boltcircle value="0" />
+                <numbolt value="0" />
                 <length value="0" />
               </engbolt>
               <enggasket>
@@ -6344,11 +6371,11 @@
             <cylinderlength value="5.875" />
             <cylinderlength2 value="0" />
             <assemblylength value="0" />
-            <kettleod value="58.72977" />
+            <kettleod value="63.99213" />
             <kettletks value=".5" />
-            <kettlecylinderlength value="161.9089" />
+            <kettlecylinderlength value="101.6131" />
             <kettleangle value="29.99997" />
-            <length value="209.25" />
+            <length value="158" />
             <engbodyflange name="front">
               <type value="6" />
               <materialid value="0" />
@@ -6485,7 +6512,7 @@
               <recesstype value="0" />
               <recessod value="0" />
               <recessdepth value="0" />
-              <hubod value="40.3745" />
+              <hubod value="0" />
               <ringod value="0" />
               <ringid value="0" />
               <ringtks value="0" />
@@ -6495,10 +6522,10 @@
               <weldheight value="0" />
               <engbolt>
                 <materialid value="0" />
-                <holeod value=".75" />
-                <od value=".625" />
-                <boltcircle value="42.125" />
-                <numbolt value="28" />
+                <holeod value="0" />
+                <od value="0" />
+                <boltcircle value="0" />
+                <numbolt value="0" />
                 <length value="0" />
               </engbolt>
               <enggasket>
@@ -6545,7 +6572,7 @@
           <enghead name="shellcover">
             <type value="3" />
             <materialid value="0" />
-            <od value="58.72977" />
+            <od value="63.99213" />
             <tks value=".375" />
             <length value="9.4375" />
             <cylinderlength value="0" />
@@ -6555,7 +6582,7 @@
             <engcover>
               <type value="3" />
               <materialid value="0" />
-              <od value="58.72977" />
+              <od value="63.99213" />
               <tks value=".375" />
               <cylinderlength value="2" />
               <conesmalldia value="0" />
@@ -6673,17 +6700,17 @@
               <type value="1" />
               <materialid value="0" />
               <idfixslide value="1" />
-              <projection value="39.875" />
-              <dist value="63.97501" />
+              <projection value="42.5" />
+              <dist value="75.3125" />
               <angle value="180" />
               <numlegs value="3" />
-              <basewidth value="50.875" />
+              <basewidth value="55.4375" />
               <basedepth value="6" />
               <basetks value=".5" />
               <webcontang value="110" />
               <webloc value="0" />
               <weblength value="0" />
-              <webwidth value="50.875" />
+              <webwidth value="55.4375" />
               <webtks value=".5" />
               <weartks value=".5" />
               <wearcontang value="120" />
@@ -6693,24 +6720,24 @@
               <gussettks value=".5" />
               <holedia value="1" />
               <slotlength value="3" />
-              <holeloclongaxis value="12.6875" />
+              <holeloclongaxis value="13.875" />
               <holeloctranaxis value="2.75" />
             </engsupport>
             <engsupport>
               <type value="1" />
               <materialid value="0" />
               <idfixslide value="2" />
-              <projection value="39.875" />
-              <dist value="192.0404" />
+              <projection value="42.5" />
+              <dist value="140.8593" />
               <angle value="180" />
               <numlegs value="3" />
-              <basewidth value="50.875" />
+              <basewidth value="55.4375" />
               <basedepth value="6" />
               <basetks value=".5" />
               <webcontang value="110" />
               <webloc value="0" />
               <weblength value="0" />
-              <webwidth value="50.875" />
+              <webwidth value="55.4375" />
               <webtks value=".5" />
               <weartks value=".5" />
               <wearcontang value="120" />
@@ -6720,7 +6747,7 @@
               <gussettks value=".5" />
               <holedia value="1" />
               <slotlength value="3" />
-              <holeloclongaxis value="12.6875" />
+              <holeloclongaxis value="13.875" />
               <holeloctranaxis value="2.75" />
             </engsupport>
           </supports>
@@ -6735,8 +6762,8 @@
               <flowdirection value="1" />
               <id value="7.981" />
               <projection value="9" />
-              <projectionfromcenter value="38.375" />
-              <dist value="89.5" />
+              <projectionfromcenter value="41" />
+              <dist value="64" />
               <angle value="180" />
               <axisangle value="180" />
               <offset value="0" />
@@ -6801,8 +6828,8 @@
               <flowdirection value="7" />
               <id value="4.026" />
               <projection value="9" />
-              <projectionfromcenter value="38.375" />
-              <dist value="207" />
+              <projectionfromcenter value="41" />
+              <dist value="155.75" />
               <angle value="180" />
               <axisangle value="180" />
               <offset value="0" />
@@ -6862,13 +6889,13 @@
             <engnozzle>
               <type value="1" />
               <materialid value="0" />
-              <od value="14" />
-              <tks value=".375" />
+              <od value="10.75" />
+              <tks value=".365" />
               <flowdirection value="8" />
-              <id value="13.25" />
+              <id value="10.02" />
               <projection value="9" />
-              <projectionfromcenter value="38.375" />
-              <dist value="99.25" />
+              <projectionfromcenter value="41" />
+              <dist value="84.5" />
               <angle value="0" />
               <axisangle value="0" />
               <offset value="0" />
@@ -6876,7 +6903,7 @@
               <VerDisplace value="0" />
               <zone value="4" />
               <coupling value="0" />
-              <flangeod value="17.5" />
+              <flangeod value="14.25" />
               <flangetks value="1" />
               <hubod value="0" />
               <hublength value="0" />
@@ -6905,8 +6932,8 @@
                 <materialid value="0" />
                 <holeod value=".75" />
                 <od value=".625" />
-                <boltcircle value="16.25" />
-                <numbolt value="16" />
+                <boltcircle value="13" />
+                <numbolt value="12" />
                 <length value="0" />
               </engbolt>
               <enggasket>
@@ -6928,21 +6955,21 @@
             <engnozzle>
               <type value="1" />
               <materialid value="0" />
-              <od value="14" />
-              <tks value=".375" />
+              <od value="10.75" />
+              <tks value=".365" />
               <flowdirection value="8" />
-              <id value="13.25" />
+              <id value="10.02" />
               <projection value="9" />
-              <projectionfromcenter value="38.375" />
-              <dist value="181.5" />
+              <projectionfromcenter value="41" />
+              <dist value="119.25" />
               <angle value="0" />
               <axisangle value="0" />
               <offset value="0" />
               <HorDisplace value="0" />
               <VerDisplace value="0" />
-              <zone value="6" />
+              <zone value="5" />
               <coupling value="0" />
-              <flangeod value="17.5" />
+              <flangeod value="14.25" />
               <flangetks value="1" />
               <hubod value="0" />
               <hublength value="0" />
@@ -6971,8 +6998,74 @@
                 <materialid value="0" />
                 <holeod value=".75" />
                 <od value=".625" />
-                <boltcircle value="16.25" />
-                <numbolt value="16" />
+                <boltcircle value="13" />
+                <numbolt value="12" />
+                <length value="0" />
+              </engbolt>
+              <enggasket>
+                <materialid value="0" />
+                <id value="0" />
+                <od value="0" />
+                <tks value="0" />
+              </enggasket>
+              <engdistributorbelt>
+                <type value="0" />
+                <materialid value="0" />
+                <od value="0" />
+                <tks value="0" />
+                <cylinderlength value="0" />
+                <innerradius value="0" />
+                <outerradius value="0" />
+              </engdistributorbelt>
+            </engnozzle>
+            <engnozzle>
+              <type value="1" />
+              <materialid value="0" />
+              <od value="10.75" />
+              <tks value=".365" />
+              <flowdirection value="8" />
+              <id value="10.02" />
+              <projection value="9" />
+              <projectionfromcenter value="41" />
+              <dist value="154" />
+              <angle value="0" />
+              <axisangle value="0" />
+              <offset value="0" />
+              <HorDisplace value="0" />
+              <VerDisplace value="0" />
+              <zone value="6" />
+              <coupling value="0" />
+              <flangeod value="14.25" />
+              <flangetks value="1" />
+              <hubod value="0" />
+              <hublength value="0" />
+              <padtks value="0" />
+              <paddiameter value="0" />
+              <reinfparlimit value="0" />
+              <nozzledesc value="Slip on" />
+              <nozzlelabel value="S5" />
+              <engdome>
+                <type value="0" />
+                <materialid value="0" />
+                <od value="0" />
+                <tks value="0" />
+                <cylinderlength value="0" />
+                <cylinderthickness value="0" />
+                <conesmalldia value="0" />
+                <coneangle value="0" />
+                <conelength value="0" />
+                <dishradius value="0" />
+                <knuckleradius value="0" />
+                <skirtlength value="0" />
+                <padtks value="0" />
+                <paddiameter value="0" />
+              </engdome>
+              <engbolt>
+                <materialid value="0" />
+                <holeod value=".75" />
+                <od value=".625" />
+                <boltcircle value="13" />
+                <numbolt value="12" />
                 <length value="0" />
               </engbolt>
               <enggasket>
@@ -7128,7 +7221,7 @@
           <baffles>
             <engbaffle>
               <type value="22" />
-              <dist value="26.95219" />
+              <dist value="19.64061" />
               <cut value="-3.288532E-06" />
               <length value="0" />
               <tks value=".375" />
@@ -7137,7 +7230,7 @@
             </engbaffle>
             <engbaffle>
               <type value="22" />
-              <dist value="51.96689" />
+              <dist value="37.34372" />
               <cut value="-3.288532E-06" />
               <length value="0" />
               <tks value=".375" />
@@ -7146,7 +7239,7 @@
             </engbaffle>
             <engbaffle>
               <type value="22" />
-              <dist value="76.98158" />
+              <dist value="55.04682" />
               <cut value="-3.288532E-06" />
               <length value="0" />
               <tks value=".375" />
@@ -7155,7 +7248,7 @@
             </engbaffle>
             <engbaffle>
               <type value="22" />
-              <dist value="101.9963" />
+              <dist value="72.74993" />
               <cut value="-3.288532E-06" />
               <length value="0" />
               <tks value=".375" />
@@ -7164,7 +7257,7 @@
             </engbaffle>
             <engbaffle>
               <type value="22" />
-              <dist value="127.011" />
+              <dist value="90.45304" />
               <cut value="-3.288532E-06" />
               <length value="0" />
               <tks value=".375" />
@@ -7173,7 +7266,7 @@
             </engbaffle>
             <engbaffle>
               <type value="22" />
-              <dist value="152.0257" />
+              <dist value="108.1561" />
               <cut value="-3.288532E-06" />
               <length value="0" />
               <tks value=".375" />
@@ -7182,7 +7275,7 @@
             </engbaffle>
             <engbaffle>
               <type value="41" />
-              <dist value="177.0404" />
+              <dist value="125.8593" />
               <cut value="0" />
               <length value="0" />
               <tks value=".375" />
@@ -7193,7 +7286,7 @@
           <engtubelayout>
             <type value="7" />
             <numtubepasses value="2" />
-            <tubelength value="177.1654" />
+            <tubelength value="125.9843" />
             <tubeod value=".75" />
             <tubeprojfromfts value=".125" />
             <tubeprojfromrts value="0" />
@@ -7201,7 +7294,7 @@
             <ybottom value="0" />
             <tubepitch value="1" />
             <tubepattern value="90" />
-            <numtubes value="568" />
+            <numtubes value="562" />
             <ribs>
               <rib value="0" />
               <rib value="0" />
@@ -7224,7 +7317,7 @@
               <materialid value="0" />
               <tubeod value=".75" />
               <tubetks value=".06496063" />
-              <tubelength value="177.1654" />
+              <tubelength value="125.9843" />
               <numtuberows value="28" />
               <tubetotubexdist value="25.4" />
               <tuberows>
@@ -7452,12 +7545,12 @@
               <tema value="R" />
             </engdesigndata>
             <engweights>
-              <dryweight value="12822.45" />
-              <wetweight value="33683.23" />
-              <bundleweight value="4955.433" />
+              <dryweight value="10833.09" />
+              <wetweight value="29659.9" />
+              <bundleweight value="3745.632" />
               <operweight value="0" />
-              <shellsidevolume value="306.1071" />
-              <tubesidevolume value="28.19464" />
+              <shellsidevolume value="278.7357" />
+              <tubesidevolume value="22.97101" />
               <bundlevolume value="0" />
             </engweights>
             <enggeneral></enggeneral>
@@ -7465,42 +7558,41 @@
         </engExchanger>
       </object>
       <object name="AspenPropertiesHS">
-        <AspenPropertiesPackage><![CDATA[MM "40.0" FLAVOR "NO" VERSION "40.0" DATETIME "Sat Dec 12 15:11:14 2026" 
+        <AspenPropertiesPackage><![CDATA[MM "40.0" FLAVOR "NO" VERSION "40.0" DATETIME "Sat Dec 12 18:09:06 2026" 
 MACHINE "WIN-NT/VC" 
 ? SETUP MAIN ? \ "RUN-CLASS" RUN-CLASS = PROP \ \ SIMULATE INTERACTIVE = NO 
 \ ? SETUP GLOBAL ? ? SETUP "SIM-OPTIONS" ? ; "ENG_MOLE" ; ? DATABANKS ? \ 
-DATABANKS FILE-SYM-NAM = ( "APV140 PURE40" "APV140 AQUEOUS" "APV140 SOLIDS" 
-"APV140 INORGANIC" "APESV140 AP-EOS" "NISTV140 NIST-TRC" ) \ ? COMPONENTS 
-MAIN ? \ COMPONENTS CID = H2O ANAME = H2O OUTNAME = H2O DBNAME1 = "WATER" 
-ANAME1 = "H2O" /  CID = CH4O ANAME = CH4O OUTNAME = CH4O DBNAME1 = "METHANOL" 
-ANAME1 = "CH4O" /  CID = "C6H12-2" ANAME = C6H12O2-1 OUTNAME = "C6H12-2" 
-DBNAME1 = "N-BUTYL-ACETATE" ANAME1 = "C6H12O2-1" \ ? COMPONENTS "COMP-LIST" 
-GLOBAL ? ? PROPERTIES MAIN ? \ GPROPERTIES GBASEOPSET = NRTL GOPSETNAME = 
-NRTL PARCON = -2 \ \ X-PROPS BOPSETNAME = "PENG-ROB" \ \ X-PROPS BOPSETNAME
- = "STEAM-TA" \ \ X-PROPS BOPSETNAME = NRTL \ \ X-PROPS BOPSETNAME = "IAPWS-95" 
-\ ? PROPERTIES "OPTION-SETS" "IAPWS-95" ? \ PARAM BASE = "IAPWS-95" \ ? 
-PROPERTIES "OPTION-SETS" NRTL ? \ PARAM BASE = NRTL \ ? PROPERTIES 
-"OPTION-SETS" "PENG-ROB" ? \ PARAM BASE = "PENG-ROB" \ ? PROPERTIES 
-"MOLEC-STRUCT" "C6H12-2" ? ? PROPERTIES "MOLEC-STRUCT" CH4O ? ? PROPERTIES 
-"MOLEC-STRUCT" H2O ? ? PROPERTIES PARAMETERS BINARY SCALAR "MLQKIJ-1" ? ; 
-"ENG_MOLE" ; \ PROP-LIST PARAMNAME = MLQKIJ SETNO = 1 \ ? PROPERTIES 
-PARAMETERS BINARY SCALAR "RKTKIJ-1" ? ; "ENG_MOLE" ; \ PROP-LIST PARAMNAME = 
-RKTKIJ SETNO = 1 \ ? PROPERTIES PARAMETERS BINARY "T-DEPENDENT" "ANDKIJ-1" ? 
-; "ENG_MOLE" ; \ PROP-LIST PARAMNAME = ANDKIJ SETNO = 1 UNITROW = 0 TUNITROW
- = 22 TUNITLABEL = F NEL = 2 \ ? PROPERTIES PARAMETERS BINARY "T-DEPENDENT" 
-"ANDMIJ-1" ? ; "ENG_MOLE" ; \ PROP-LIST PARAMNAME = ANDMIJ SETNO = 1 UNITROW
- = 0 TUNITROW = 22 TUNITLABEL = F NEL = 2 \ ? PROPERTIES PARAMETERS BINARY 
-"T-DEPENDENT" "HENRY-1" ? ; "ENG_MOLE" ; \ PROP-LIST PARAMNAME = HENRY SETNO
- = 1 UNITROW = 20 UNITLABEL = psia TUNITROW = 22 TUNITLABEL = F BDBANK = ( 
-"APV140 BINARY" "APV140 HENRY-AP" ) NEL = 7 \ ? PROPERTIES PARAMETERS BINARY 
-"T-DEPENDENT" "MUKIJ-1" ? ; "ENG_MOLE" ; \ PROP-LIST PARAMNAME = MUKIJ SETNO
- = 1 UNITROW = 0 TUNITROW = 22 TUNITLABEL = F NEL = 6 \ ? PROPERTIES 
-PARAMETERS BINARY "T-DEPENDENT" "MULIJ-1" ? ; "ENG_MOLE" ; \ PROP-LIST 
-PARAMNAME = MULIJ SETNO = 1 UNITROW = 0 TUNITROW = 22 TUNITLABEL = F NEL = 11 
-\ ? PROPERTIES PARAMETERS BINARY "T-DEPENDENT" "NRTL-1" ? ; "ENG_MOLE" ; \ 
-PROP-LIST PARAMNAME = NRTL SETNO = 1 UNITROW = 0 TUNITROW = 22 TUNITLABEL = F 
-BDBANK = ( "APV140 VLE-IG" "APV140 LLE-ASPEN" "APV140 VLE-LIT" ) NEL = 12 \ 
-\ BPVAL PARAMNAME2 = NRTL CID1 = H2O CID2 = CH4O UNITROW2 = 0 TUNITROW2 = 22 
+DATABANKS \ ? COMPONENTS MAIN ? \ COMPONENTS CID = H2O ANAME = H2O OUTNAME = 
+H2O DBNAME1 = "WATER" ANAME1 = "H2O" /  CID = CH4O ANAME = CH4O OUTNAME = 
+CH4O DBNAME1 = "METHANOL" ANAME1 = "CH4O" /  CID = "C6H12-2" ANAME = 
+C6H12O2-1 OUTNAME = "C6H12-2" DBNAME1 = "N-BUTYL-ACETATE" ANAME1 = "C6H12O2-1" 
+\ ? COMPONENTS "COMP-LIST" GLOBAL ? ? PROPERTIES MAIN ? \ GPROPERTIES 
+GBASEOPSET = NRTL GOPSETNAME = NRTL PARCON = -2 \ \ X-PROPS BOPSETNAME = 
+"PENG-ROB" \ \ X-PROPS BOPSETNAME = "STEAM-TA" \ \ X-PROPS BOPSETNAME = NRTL 
+\ \ X-PROPS BOPSETNAME = "IAPWS-95" \ ? PROPERTIES "OPTION-SETS" "IAPWS-95" ? 
+\ PARAM BASE = "IAPWS-95" \ ? PROPERTIES "OPTION-SETS" NRTL ? \ PARAM BASE = 
+NRTL \ ? PROPERTIES "OPTION-SETS" "PENG-ROB" ? \ PARAM BASE = "PENG-ROB" \ ? 
+PROPERTIES "MOLEC-STRUCT" "C6H12-2" ? ? PROPERTIES "MOLEC-STRUCT" CH4O ? ? 
+PROPERTIES "MOLEC-STRUCT" H2O ? ? PROPERTIES PARAMETERS BINARY SCALAR 
+"MLQKIJ-1" ? ; "ENG_MOLE" ; \ PROP-LIST PARAMNAME = MLQKIJ SETNO = 1 UNITROW
+ = 0 \ ? PROPERTIES PARAMETERS BINARY SCALAR "RKTKIJ-1" ? ; "ENG_MOLE" ; \ 
+PROP-LIST PARAMNAME = RKTKIJ SETNO = 1 UNITROW = 0 \ ? PROPERTIES PARAMETERS 
+BINARY "T-DEPENDENT" "ANDKIJ-1" ? ; "ENG_MOLE" ; \ PROP-LIST PARAMNAME = 
+ANDKIJ SETNO = 1 UNITROW = 0 TUNITROW = 22 TUNITLABEL = F NEL = 2 \ ? 
+PROPERTIES PARAMETERS BINARY "T-DEPENDENT" "ANDMIJ-1" ? ; "ENG_MOLE" ; \ 
+PROP-LIST PARAMNAME = ANDMIJ SETNO = 1 UNITROW = 0 TUNITROW = 22 TUNITLABEL
+ = F NEL = 2 \ ? PROPERTIES PARAMETERS BINARY "T-DEPENDENT" "HENRY-1" ? ; 
+"ENG_MOLE" ; \ PROP-LIST PARAMNAME = HENRY SETNO = 1 UNITROW = 20 UNITLABEL
+ = psia TUNITROW = 22 TUNITLABEL = F BDBANK = ( "APV140 BINARY" 
+"APV140 HENRY-AP" ) NEL = 7 \ ? PROPERTIES PARAMETERS BINARY "T-DEPENDENT" 
+"MUKIJ-1" ? ; "ENG_MOLE" ; \ PROP-LIST PARAMNAME = MUKIJ SETNO = 1 UNITROW = 0 
+TUNITROW = 22 TUNITLABEL = F NEL = 6 \ ? PROPERTIES PARAMETERS BINARY 
+"T-DEPENDENT" "MULIJ-1" ? ; "ENG_MOLE" ; \ PROP-LIST PARAMNAME = MULIJ SETNO
+ = 1 UNITROW = 0 TUNITROW = 22 TUNITLABEL = F NEL = 11 \ ? PROPERTIES 
+PARAMETERS BINARY "T-DEPENDENT" "NRTL-1" ? ; "ENG_MOLE" ; \ PROP-LIST 
+PARAMNAME = NRTL SETNO = 1 UNITROW = 0 TUNITROW = 22 TUNITLABEL = F BDBANK = 
+( "APV140 VLE-IG" "APV140 LLE-ASPEN" "APV140 VLE-LIT" ) NEL = 12 \ \ BPVAL 
+PARAMNAME2 = NRTL CID1 = H2O CID2 = CH4O UNITROW2 = 0 TUNITROW2 = 22 
 TUNITLABEL2 = F VAL1 = "APV140 VLE-IG" VAL2 = "APV140 VLE-IG" VAL3 = 
 "APV140 VLE-IG" VAL4 = "APV140 VLE-IG" VAL5 = "APV140 VLE-IG" VAL6 = 
 "APV140 VLE-IG" VAL7 = "APV140 VLE-IG" VAL8 = "APV140 VLE-IG" VAL9 = 
@@ -7538,7 +7630,6 @@ paramdata APV140 BINARY
 paramdata APV140 HENRY-AP
 paramdata APV140 PITZER
 paramdata APV140 EOS-LIT
-paramdata APV140 HENRY-AP
 paramdata APV140 SRK-ASPEN
 paramdata APV140 PC-SAFT
 paramdata APV140 POLYPCSF
@@ -7602,21 +7693,21 @@ rspenabled 0
 pinchenabled 0
 linklimit 5000
 material_color 0
-material_style 983041
+material_style 0
 material_width 1
 heat_color 0
-heat_style 983042
+heat_style 2
 heat_width 1
 heat_termid Q
 work_color 0
-work_style 983043
+work_style 1
 work_width 1
 work_termid W
 connections_color 9
-connections_style 983044
+connections_style 3
 connections_width 1
 measurements_color 4
-measurements_style 983044
+measurements_style 3
 measurements_width 1
 power_color 10
 power_style 5
@@ -7663,8 +7754,8 @@ $_SUMMARY_FILE
  LSET STATUS (%STATUS)                                                          
  DSET RUN-STATUS STATUS @STATUS ( 8 * * * * * )                                 
  DSET RUN-STATUS COMPSTAT @L_1 (0)                                              
- DSET RUN-STATUS RUNID @RUNID ("_4416jrq")                                      
- DSET RUN-STATUS IT @IT ( "DECEMBER 12, 2026   3:11:13 P.M." "_4416jrq.inm" 2)  
+ DSET RUN-STATUS RUNID @RUNID ("_2041bkb")                                      
+ DSET RUN-STATUS IT @IT ( "DECEMBER 12, 2026   6:09:05 P.M." "_2041bkb.inm" 2)  
 ]]></AspenPropertiesPackage>
       </object>
       <object name="COMThermoInfoCS"></object>

@@ -1,0 +1,40 @@
+วิธีรัน Aspen EDR ใหม่ให้ overdesign = 10% ± 0.2% (area ratio 1.098–1.102)
+===========================================================================
+
+หลักการ: area ratio (dirty) = L / L_required  (ตรงกับไฟล์ EDR ทุกเครื่อง)
+ดังนั้นความยาวท่อเป้าหมาย L_target = 1.10 × "Tube length - required" จากผล EDR รอบล่าสุด
+
+เครื่อง          | L เดิม     | L_required (EDR) | ratio เดิม | L เป้าหมาย (รอบแรก)
+-----------------|-----------|------------------|-----------|---------------------
+Heater MER-HP    | 2,850 mm  | 2,552.9 mm       | 1.12      | 2,808 mm
+Cooler           | 5,100 mm  | 4,603.5 mm (15.1035 ft) | 1.108 | 5,064 mm (16.614 ft)
+Condenser C2     | 5,000 mm  | 4,337.7 mm       | 1.15      | 4,771 mm
+Reboiler C2      | 3,200 mm  | 2,437.4 mm       | 1.31      | 2,681 mm
+HEATX            | 3,353 mm  | 2,872.6 mm       | 1.17      | 3,160 mm
+
+ขั้นตอน (ทำทีละเครื่อง, โหมด Rating/Checking เหมือนเดิม)
+1. เปิดไฟล์ .EDR รอบสุดท้ายของเครื่องนั้น
+2. Input > Exchanger Geometry > Tubes > Tube length = ค่า "L เป้าหมาย" ในตาราง
+   - ไม่ต้องเปลี่ยนจำนวนท่อ, shell, pass, pitch
+   - Baffle: คง baffle spacing เดิมไว้ (จำนวน baffle จะลดลงเอง) ถ้า EDR ถามให้ใช้ spacing เดิม
+3. Run แล้วดู Results > Overall Summary > "Actual/Required area ratio (dirty)"
+4. ถ้ายังไม่อยู่ใน 1.098–1.102 ให้ปรับ L ใหม่ด้วยสูตร
+       L_new = L_ที่เพิ่งรัน × 1.100 / ratio_ที่ได้
+   แล้วรันซ้ำ (ปกติ 1–2 รอบก็เข้า)
+5. เช็คก่อนเซฟ:
+   - ΔP shell ≤ 0.15 bar, ΔP tube ≤ 0.30 bar
+   - Vibration: ไม่มีจุด "serious" (ดู Results > Mechanical/Vibration)
+   - Reboiler: ดู q/q_cb (Critical heat flux) ใน EDR ต้อง ≤ 0.7 (คาดว่าจะได้ ~0.61)
+   - ไม่มี warning/advisory ใหม่ที่ร้ายแรง
+6. Save as ไฟล์ใหม่ เช่น Heater_10pct.EDR
+7. พิมพ์ PDF ผลลัพธ์ทั้งชุด (File > Print > All results) เหมือนที่เคยส่ง
+   หน้าที่ต้องมี: Overall Summary, TEMA sheet, Setting plan, Cost/Weights
+
+ส่งกลับมา: ไฟล์ .EDR 5 ไฟล์ + PDF ผลลัพธ์ทั้ง 5 เครื่อง
+(Heater ขอไฟล์ .EDR รุ่นที่มี bellows ด้วย เพราะใน zip ตอนนี้เป็นรุ่นเก่า)
+
+ข้อควรระวัง
+- Condenser: ความยาวรวมทั้งเครื่องจะลดจาก 6.69 m เหลือประมาณ 6.46 m (ยังเกิน 6 m ถ้าอาจารย์นับความยาวรวม)
+- Reboiler: ใน Excel q/q_cb จะเพิ่มเป็น ~0.82 (เกิน 0.7) เพราะสูตร Palen–Small ใน lecture อนุรักษ์นิยมกว่า EDR
+  ถ้าอาจารย์ยึด Excel ต้องคุยกันอีกที
+- HEATX/Condenser เคยมีปัญหา resonance ถ้ารันแล้วเจอ "yes"/serious ให้ปรับ baffle spacing เล็กน้อยหรือเพิ่ม deresonating baffle

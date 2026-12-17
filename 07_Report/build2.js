@@ -710,6 +710,29 @@ CALC_COND.forEach(([a, c]) => b.push(STEP([run(a + ': ', { bold: true }), run(c)
 b.push(new Paragraph({ keepNext: true, spacing: { before: 200, after: 80 }, children: [run('E.4 Reboiler C2', { bold: true })] }));
 CALC_REB.forEach(([a, c]) => b.push(STEP([run(a + ': ', { bold: true }), run(c)])));
 
+// ---------------- Appendix F: revisions after consult ----------------
+b.push(new Paragraph({ pageBreakBefore: true, children: [] }));
+b.push(H(2, 'Appendix F', { center: true }));
+b.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 160 }, children: [run('สรุปสิ่งที่แก้ไขหลังการ consult กับอาจารย์', { bold: true })] }));
+b.push(P('ตารางด้านล่างสรุปสิ่งที่กลุ่มแก้ไขในรายงาน ไฟล์ Excel และไฟล์ Aspen EDR หลังรับคำแนะนำจากการ consult โดยรายละเอียดของแต่ละรอบการปรับแบบอยู่ในตารางขั้นตอนการปรับแบบของแต่ละเครื่องใน Part B และ Part C2'));
+b.push(TCAP('สรุปสิ่งที่แก้ไขหลังการ consult'));
+b.push(T([
+  ['หัวข้อ', 'ก่อนแก้ไข', 'หลังแก้ไข'],
+  ['เกณฑ์ overdesign', 'area ratio ≥ 1.10 (overdesign 10–31%)', '10% ± 0.2% (area ratio 1.098–1.102) ทุกเครื่อง ปรับความยาวท่อใน Aspen EDR จนผ่าน'],
+  ['Heater MER-HP', 'L 2.85 m, area ratio 1.12, 25,430 USD', 'L 2.784 m, area ratio 1.1004, 25,346 USD'],
+  ['Cooler', 'L 5.10 m, area ratio 1.108, 31,682 USD', 'L 5.064 m, area ratio 1.1008, 31,609 USD'],
+  ['Condenser C2', 'L 5.00 m, area ratio 1.15, 205,464 USD', 'L 4.757 m, area ratio 1.1003, 202,714 USD'],
+  ['Reboiler C2', 'ช่วงตรง 3.20 m, area ratio 1.31, 65,819 USD', 'ช่วงตรง 2.64 m, area ratio 1.1008, 62,910 USD'],
+  ['HEATX', '244 ท่อ × 3.30 m, area ratio 1.11, 24,460 USD', '244 ท่อ × 3.205 m, baffle ขาเข้า 385 mm, area ratio 1.0996, 25,758 USD; คืนทุน 1.9 เดือน'],
+  ['การเปรียบเทียบ Excel กับ EDR', 'Excel ใช้ความยาวเดิม', 'คำนวณ Excel ใหม่ที่ความยาวเดียวกับ EDR ทุกเครื่อง และใส่ค่า EDR รอบสุดท้ายในทุกตาราง'],
+  ['ขั้นตอนการคำนวณ', 'แสดงทีละขั้นในเนื้อหา Part B', 'ย้ายไป Appendix E เนื้อหาหลักเหลือผลสรุป'],
+  ['ขั้นตอนการปรับแบบ', 'ไม่มี', 'เพิ่มตารางขั้นตอนการปรับแบบของทุกเครื่อง (สิ่งที่ปรับ ผลใน EDR และเหตุผล)'],
+  ['Temperature profile', 'แกน x เป็นภาระความร้อน (Q)', 'แกน x เป็นตำแหน่งตามความยาวเครื่อง (m)'],
+  ['ภาคผนวก B และ D', 'TEMA sheet, setting plan และ Costs/Weights ชุดเดิม', 'แทนด้วยผล EDR รอบสุดท้ายของทุกเครื่อง'],
+  ['ไฟล์ Excel', 'เกณฑ์ overdesign 10–20%', 'ใส่ค่า EDR รอบสุดท้าย เกณฑ์ 10% ± 0.2% และเพิ่มกราฟ overdesign ของ EDR เทียบเส้นเกณฑ์'],
+  ['หน้าปก', 'ไม่มีเลขกลุ่ม', 'เพิ่ม “กลุ่มที่ 8”'],
+], [2200, 3200, 3960], { size: 24, left: [0, 1, 2] }));
+
 // =====================================================================
 // TOC (from toc.json page map when available)
 // =====================================================================

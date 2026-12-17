@@ -38,7 +38,7 @@ def shell(ax, title, kettle=False):
 import numpy as np
 LEG = {'fig_heater.png': dict(loc='lower right', bbox_to_anchor=(1, 0.1)), 'fig_hx.png': dict(loc='lower right', bbox_to_anchor=(1, 0.1)), 'fig_cooler.png': dict(loc='upper left', bbox_to_anchor=(0, 0.92))}
 L_NAME = ['']
-L_TUBE = {'fig_heater.png': 2.85, 'fig_cooler.png': 5.10, 'fig_cond.png': 5.00, 'fig_reb.png': 3.20, 'fig_hx.png': 3.353}
+L_TUBE = {'fig_heater.png': 2.784, 'fig_cooler.png': 5.064, 'fig_cond.png': 4.757, 'fig_reb.png': 2.640, 'fig_hx.png': 3.205}
 
 
 def qt(ax, Q, hot, cold, hlab, clab, note=None, L=1.0):
